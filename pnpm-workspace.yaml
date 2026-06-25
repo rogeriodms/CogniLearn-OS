@@ -1,0 +1,7 @@
+packages:
+  - "apps/*"
+  - "core/*"
+  - "core/agents/*"
+  - "sdk/*"
+  - "knowledge-packs/*"
+  - "tooling/*"

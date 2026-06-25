@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "packId": "english@1.0.0",
+  "concepts": [
+    {
+      "id": "english:greetings",
+      "slug": "greetings",
+      "label": "Greetings",
+      "description": "Basic hello, goodbye, and polite introductions",
+      "difficulty": "beginner",
+      "bloomLevel": "remember"
+    },
+    {
+      "id": "english:personal-pronouns",
+      "slug": "personal-pronouns",
+      "label": "Personal Pronouns",
+      "description": "I, you, he, she, it, we, they",
+      "difficulty": "beginner",
+      "bloomLevel": "remember"
+    },
+    {
+      "id": "english:verb-to-be",
+      "slug": "verb-to-be",
+      "label": "Verb To Be",
+      "description": "Present simple forms: am, is, are",
+      "difficulty": "beginner",
+      "bloomLevel": "understand"
+    },
+    {
+      "id": "english:articles",
+      "slug": "articles",
+      "label": "Articles",
+      "description": "Definite and indefinite articles: a, an, the",
+      "difficulty": "beginner",
+      "bloomLevel": "understand"
+    },
+    {
+      "id": "english:plural-nouns",
+      "slug": "plural-nouns",
+      "label": "Plural Nouns",
+      "description": "Regular plural forms and common exceptions",
+      "difficulty": "beginner",
+      "bloomLevel": "apply"
+    },
+    {
+      "id": "english:present-simple",
+      "slug": "present-simple",
+      "label": "Present Simple",
+      "description": "Habits and general truths in present simple",
+      "difficulty": "beginner",
+      "bloomLevel": "apply"
+    },
+    {
+      "id": "english:question-words",
+      "slug": "question-words",
+      "label": "Question Words",
+      "description": "Who, what, where, when, why, how",
+      "difficulty": "beginner",
+      "bloomLevel": "understand"
+    },
+    {
+      "id": "english:numbers-1-20",
+      "slug": "numbers-1-20",
+      "label": "Numbers 1-20",
+      "description": "Cardinal numbers from one to twenty",
+      "difficulty": "beginner",
+      "bloomLevel": "remember"
+    },
+    {
+      "id": "english:colors",
+      "slug": "colors",
+      "label": "Colors",
+      "description": "Basic color vocabulary",
+      "difficulty": "beginner",
+      "bloomLevel": "remember"
+    },
+    {
+      "id": "english:family-members",
+      "slug": "family-members",
+      "label": "Family Members",
+      "description": "Mother, father, sister, brother, and relatives",
+      "difficulty": "beginner",
+      "bloomLevel": "remember"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "english",
+  "slug": "english",
+  "title": "English A1 Foundations",
+  "description": "Beginner English knowledge pack with core A1 concepts",
+  "version": "1.0.0",
+  "language": "en",
+  "domain": "language.english",
+  "cefrLevel": "A1",
+  "author": "CogniLearn",
+  "license": "proprietary",
+  "checksum": "sha256:placeholder",
+  "conceptCount": 10,
+  "documentCount": 0,
+  "createdAt": "2025-06-01T00:00:00.000Z"
+}

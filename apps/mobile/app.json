@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "CogniLearn",
+    "slug": "cognilearn",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "scheme": "cognilearn",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "bundleIdentifier": "com.cognilearn.app",
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.cognilearn.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#ffffff"
+      }
+    },
+    "plugins": ["expo-router"],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}

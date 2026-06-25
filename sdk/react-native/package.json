@@ -1,0 +1,46 @@
+{
+  "name": "@cognilearn/sdk-react-native",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "React Native SDK for CogniLearn OS",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsup src/index.ts --format esm --dts --clean",
+    "clean": "rm -rf dist",
+    "lint": "eslint src tests",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@cognilearn/analytics": "workspace:*",
+    "@cognilearn/digital-twin": "workspace:*",
+    "@cognilearn/learning-engine": "workspace:*",
+    "@cognilearn/memory-engine": "workspace:*",
+    "@cognilearn/planner": "workspace:*",
+    "@cognilearn/rag-engine": "workspace:*",
+    "@cognilearn/shared": "workspace:*",
+    "expo-sqlite": "~15.0.3"
+  },
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "react-native": ">=0.76.0"
+  },
+  "devDependencies": {
+    "@cognilearn/eslint-config": "workspace:*",
+    "@cognilearn/tsconfig": "workspace:*",
+    "@types/react": "^18.3.18",
+    "eslint": "^9.17.0",
+    "react": "^18.3.1",
+    "tsup": "^8.3.5",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}
