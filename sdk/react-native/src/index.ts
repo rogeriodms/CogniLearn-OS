@@ -52,6 +52,10 @@ export {
   PlainSqliteAdapter,
 } from './sqlite/sqlcipher-adapter.js';
 export type { ISqlCipherAdapter, SqlCipherConfig } from './sqlite/sqlcipher-adapter.js';
+export {
+  registerExpoSqlCipherAdapter,
+  ExpoSqlCipherAdapter,
+} from './sqlite/expo-sqlcipher-adapter.js';
 export { applySqlCipherIfConfigured } from './sqlite/secure-connection.js';
 export { ReactNativeLlamaProvider, isReactNativeRuntime } from './llm/react-native-llm-provider.js';
 export { mapDigitalTwinToSnapshot } from './types.js';

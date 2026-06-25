@@ -3,20 +3,26 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "description": "CogniLearn OS desktop shell (Node POC)",
-  "main": "./dist/main.js",
+  "description": "CogniLearn OS desktop app (Electron + local agents)",
+  "main": "electron-dist/electron/main.js",
   "scripts": {
-    "build": "tsup src/main.ts --format esm --clean",
-    "clean": "rm -rf dist",
+    "build": "tsc -p tsconfig.electron.json",
+    "build:electron": "tsc -p tsconfig.electron.json",
+    "clean": "rm -rf dist electron-dist",
     "dev": "tsx src/main.ts",
-    "lint": "eslint src",
-    "typecheck": "tsc --noEmit",
+    "electron:dev": "pnpm build:electron && electron electron-dist/electron/main.js",
+    "lint": "eslint src electron",
+    "typecheck": "tsc --noEmit && tsc -p tsconfig.electron.json --noEmit",
     "test": "vitest run"
   },
   "dependencies": {
     "@cognilearn/ai-runtime": "workspace:*",
+    "@cognilearn/analytics": "workspace:*",
     "@cognilearn/content-engine": "workspace:*",
+    "@cognilearn/digital-twin": "workspace:*",
+    "@cognilearn/learning-engine": "workspace:*",
     "@cognilearn/planner": "workspace:*",
+    "@cognilearn/rag-engine": "workspace:*",
     "@cognilearn/shared": "workspace:*"
   },
   "devDependencies": {
@@ -27,5 +33,8 @@
     "tsx": "^4.19.2",
     "typescript": "^5.7.2",
     "vitest": "^2.1.8"
+  },
+  "optionalDependencies": {
+    "electron": "^33.2.1"
   }
 }

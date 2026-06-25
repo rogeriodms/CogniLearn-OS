@@ -1,4 +1,4 @@
-appId: com.cognilearn.mobile
+appId: com.cognilearn.app
 ---
 - launchApp
 - assertVisible:

@@ -10,14 +10,18 @@
     "lint": "eslint app",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
-    "test:e2e": "maestro test e2e/maestro/flows/smoke.yaml"
+    "test:e2e": "maestro test e2e/maestro/flows/",
+    "test:e2e:smoke": "maestro test e2e/maestro/flows/smoke.yaml",
+    "test:e2e:full": "maestro test e2e/maestro/flows/full-journey.yaml"
   },
   "dependencies": {
+    "@cognilearn/expo-llama-native": "workspace:*",
     "@cognilearn/sdk-react-native": "workspace:*",
     "expo": "~52.0.23",
     "expo-constants": "~17.0.3",
     "expo-linking": "~7.0.3",
     "expo-router": "~4.0.14",
+    "expo-secure-store": "~14.0.1",
     "expo-sqlite": "~15.0.3",
     "expo-status-bar": "~2.0.0",
     "react": "18.3.1",

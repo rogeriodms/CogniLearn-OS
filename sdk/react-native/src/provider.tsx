@@ -6,9 +6,30 @@ import { createLearnerId } from '@cognilearn/shared';
 import { bootstrapCogniLearn, createCogniLearnServices } from './bootstrap.js';
 import type { BootstrapPhase, CogniLearnConfig, CogniLearnContextValue, ResolvedCogniLearnConfig } from './context-types.js';
 import { CogniLearnContext, useCogniLearnContext } from './context.js';
+import { isReactNativeRuntime } from './llm/react-native-llm-provider.js';
 import { openCogniLearnDatabase } from './sqlite/connection.js';
 
 const DEFAULT_LEARNER_ID = createLearnerId('00000000-0000-4000-8000-000000000001');
+
+async function initializeNativeModules(config: CogniLearnConfig): Promise<void> {
+  if (!isReactNativeRuntime()) {
+    return;
+  }
+
+  try {
+    const { registerExpoSqlCipherAdapter } = await import('./sqlite/expo-sqlcipher-adapter.js');
+    await registerExpoSqlCipherAdapter();
+  } catch {
+    // SecureStore optional until installed in host app.
+  }
+
+  try {
+    const { installLlamaBridge } = await import('@cognilearn/expo-llama-native');
+    await installLlamaBridge({ preferMock: config.llmMode === 'mock' });
+  } catch {
+    // Native module optional — ReactNativeLlamaProvider falls back to mock.
+  }
+}
 
 export interface CogniLearnProviderProps extends PropsWithChildren {
   readonly config?: CogniLearnConfig;
@@ -24,14 +45,17 @@ export function CogniLearnProvider({ children, config = {} }: CogniLearnProvider
       dbName: config.dbName ?? 'cognilearn.db',
       learnerId: config.learnerId ?? DEFAULT_LEARNER_ID,
       llmMode: config.llmMode ?? 'mock',
+      useSqlCipher: config.useSqlCipher ?? false,
+      ...(config.useBundledEnglishPack !== undefined
+        ? { useBundledEnglishPack: config.useBundledEnglishPack }
+        : isReactNativeRuntime()
+          ? { useBundledEnglishPack: true }
+          : {}),
       ...(config.displayName !== undefined ? { displayName: config.displayName } : {}),
       ...(config.modelPath !== undefined ? { modelPath: config.modelPath } : {}),
       ...(config.contextSize !== undefined ? { contextSize: config.contextSize } : {}),
       ...(config.nGpuLayers !== undefined ? { nGpuLayers: config.nGpuLayers } : {}),
       ...(config.englishPackPath !== undefined ? { englishPackPath: config.englishPackPath } : {}),
-      ...(config.useBundledEnglishPack !== undefined
-        ? { useBundledEnglishPack: config.useBundledEnglishPack }
-        : {}),
     }),
     [config],
   );
@@ -42,8 +66,14 @@ export function CogniLearnProvider({ children, config = {} }: CogniLearnProvider
     (async () => {
       setPhase('bootstrapping');
       try {
+        await initializeNativeModules(config);
+
         const { db, services } = await bootstrapCogniLearn(
-          () => openCogniLearnDatabase(resolvedConfig.dbName),
+          () =>
+            openCogniLearnDatabase({
+              dbName: resolvedConfig.dbName,
+              ...(resolvedConfig.useSqlCipher ? { useDeviceKey: true } : {}),
+            }),
           resolvedConfig,
         );
 
@@ -92,7 +122,7 @@ export function CogniLearnProvider({ children, config = {} }: CogniLearnProvider
     return () => {
       cancelled = true;
     };
-  }, [resolvedConfig]);
+  }, [config, resolvedConfig]);
 
   if ((phase === 'idle' || phase === 'bootstrapping') && !contextValue) {
     return null;

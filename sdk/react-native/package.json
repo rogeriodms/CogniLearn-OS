@@ -20,6 +20,7 @@
     "test": "vitest run"
   },
   "dependencies": {
+    "@cognilearn/expo-llama-native": "workspace:*",
     "@cognilearn/ai-runtime": "workspace:*",
     "@cognilearn/analytics": "workspace:*",
     "@cognilearn/content-engine": "workspace:*",
@@ -30,6 +31,9 @@
     "@cognilearn/rag-engine": "workspace:*",
     "@cognilearn/shared": "workspace:*",
     "expo-sqlite": "~15.0.3"
+  },
+  "optionalDependencies": {
+    "expo-secure-store": "~14.0.1"
   },
   "peerDependencies": {
     "react": ">=18.0.0",

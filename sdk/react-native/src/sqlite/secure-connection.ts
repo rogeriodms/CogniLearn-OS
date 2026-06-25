@@ -22,6 +22,6 @@ export async function applySqlCipherIfConfigured(
     return { encrypted: false };
   }
 
-  await cipher.applyKey(key);
+  await cipher.applyKey(connection, key);
   return { encrypted: true };
 }

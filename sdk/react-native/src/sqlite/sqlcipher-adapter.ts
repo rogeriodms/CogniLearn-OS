@@ -4,11 +4,8 @@ export interface SqlCipherConfig {
 }
 
 export interface ISqlCipherAdapter {
-  /** Returns true when the native SQLite build supports PRAGMA key / SQLCipher. */
   isSupported(): Promise<boolean>;
-  /** Applies encryption key to an opened database connection. */
-  applyKey(key: string): Promise<void>;
-  /** Derives or loads a per-device encryption key (e.g. from SecureStore). */
+  applyKey(connection: import('./connection.js').SqliteConnection, key: string): Promise<void>;
   resolveDeviceKey(): Promise<string | null>;
 }
 
@@ -18,7 +15,10 @@ export class PlainSqliteAdapter implements ISqlCipherAdapter {
     return false;
   }
 
-  async applyKey(_key: string): Promise<void> {
+  async applyKey(
+    _connection: import('./connection.js').SqliteConnection,
+    _key: string,
+  ): Promise<void> {
     // Plain SQLite — encryption skipped until native SQLCipher is linked.
   }
 

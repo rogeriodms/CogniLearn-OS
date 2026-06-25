@@ -1,0 +1,26 @@
+{
+  "name": "@cognilearn/expo-llama-native",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Expo native module bridge for on-device llama.cpp inference",
+  "main": "build/index.js",
+  "types": "build/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "clean": "rm -rf build",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@cognilearn/ai-runtime": "workspace:*",
+    "expo-modules-core": "~2.2.0"
+  },
+  "devDependencies": {
+    "@cognilearn/tsconfig": "workspace:*",
+    "typescript": "^5.7.2"
+  },
+  "peerDependencies": {
+    "expo": "*",
+    "react": "*",
+    "react-native": "*"
+  }
+}

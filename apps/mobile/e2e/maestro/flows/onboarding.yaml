@@ -1,0 +1,14 @@
+appId: com.cognilearn.app
+---
+- launchApp:
+    arguments:
+      EXPO_PUBLIC_E2E: "1"
+- openLink: cognilearn://onboarding
+- assertVisible:
+    id: onboarding.screen
+- assertVisible:
+    id: button.onboarding.start
+- tapOn:
+    id: button.onboarding.start
+- assertVisible:
+    id: dashboard.screen

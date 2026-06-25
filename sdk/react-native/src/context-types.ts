@@ -18,12 +18,20 @@ export interface CogniLearnConfig {
   readonly englishPackPath?: string;
   /** Load embedded English pack (default on React Native) */
   readonly useBundledEnglishPack?: boolean;
+  /** Enable SQLCipher with per-device key from SecureStore */
+  readonly useSqlCipher?: boolean;
 }
 
 export type ResolvedCogniLearnConfig = Required<Pick<CogniLearnConfig, 'locale' | 'dbName' | 'llmMode'>> &
   Pick<
     CogniLearnConfig,
-    'displayName' | 'modelPath' | 'contextSize' | 'nGpuLayers' | 'englishPackPath'
+    | 'displayName'
+    | 'modelPath'
+    | 'contextSize'
+    | 'nGpuLayers'
+    | 'englishPackPath'
+    | 'useBundledEnglishPack'
+    | 'useSqlCipher'
   > & {
     readonly learnerId: LearnerId;
   };

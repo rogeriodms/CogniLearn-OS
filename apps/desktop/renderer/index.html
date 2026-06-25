@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="pt">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CogniLearn OS — Desktop</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app" data-testid="desktop.screen">
+      <header>
+        <h1>CogniLearn OS</h1>
+        <p id="meta" class="meta">Loading…</p>
+      </header>
+
+      <main id="dashboard" class="panel" data-testid="desktop.dashboard">
+        <h2>English Lesson</h2>
+        <p>Offline-first tutor powered by local AI agents.</p>
+        <button id="startBtn" data-testid="desktop.start">Start lesson</button>
+      </main>
+
+      <main id="lesson" class="panel hidden" data-testid="desktop.lesson">
+        <h2 id="lessonTitle">Lesson</h2>
+        <p id="lessonPhase" class="phase" data-testid="desktop.lesson.phase">intro</p>
+        <article class="card">
+          <h3>Motivation</h3>
+          <p id="motivationText" data-testid="desktop.lesson.motivation"></p>
+        </article>
+        <article class="card">
+          <h3>Teacher</h3>
+          <p id="teacherText" data-testid="desktop.lesson.teacher"></p>
+        </article>
+        <article id="exerciseCard" class="card hidden">
+          <h3>Exercise</h3>
+          <p id="exerciseText" data-testid="desktop.lesson.exercise"></p>
+          <button id="submitExercise" data-testid="desktop.lesson.exercise.submit">Submit answer</button>
+        </article>
+        <article id="summaryCard" class="card hidden">
+          <h3>Summary</h3>
+          <p id="summaryText" data-testid="desktop.lesson.summary"></p>
+        </article>
+        <button id="advanceBtn" data-testid="desktop.lesson.advance">Continue</button>
+        <p id="doneText" class="done hidden" data-testid="desktop.lesson.done">Session complete!</p>
+      </main>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>

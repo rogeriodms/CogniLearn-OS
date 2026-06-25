@@ -1,0 +1,10 @@
+{
+  "extends": "@cognilearn/tsconfig/node.json",
+  "compilerOptions": {
+    "outDir": "build",
+    "rootDir": "src",
+    "declaration": true,
+    "jsx": "react-jsx"
+  },
+  "include": ["src/**/*"]
+}

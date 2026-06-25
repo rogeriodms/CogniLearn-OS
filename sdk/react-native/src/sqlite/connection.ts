@@ -2,7 +2,6 @@ import type { SQLiteDatabase } from 'expo-sqlite';
 import * as SQLite from 'expo-sqlite';
 
 import { applySqlCipherIfConfigured, type SecureDatabaseOptions } from './secure-connection.js';
-import { getSqlCipherAdapter } from './sqlcipher-adapter.js';
 
 export interface SqliteConnection {
   readonly db: SQLiteDatabase;
@@ -43,13 +42,10 @@ export async function openCogniLearnDatabase(
     },
   };
 
-  const cipher = getSqlCipherAdapter();
-  if (options.encryptionKey && (await cipher.isSupported())) {
-    await cipher.applyKey(options.encryptionKey);
-  }
+  const { encrypted } = await applySqlCipherIfConfigured(connection, options);
+  void encrypted;
 
   await connection.exec(BOOTSTRAP_SQL);
-  await applySqlCipherIfConfigured(connection, options);
 
   return connection;
 }

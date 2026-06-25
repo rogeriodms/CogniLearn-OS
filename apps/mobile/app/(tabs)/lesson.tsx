@@ -15,6 +15,10 @@ export default function LessonScreen() {
     advancePhase,
   } = useLessonFlow();
 
+  const isExercise = session?.phase === 'exercise';
+  const isSummary = session?.phase === 'summary';
+  const isCompleted = session?.phase === 'completed';
+
   return (
     <ScrollView contentContainerStyle={styles.container} testID="lesson.screen">
       {session ? (
@@ -32,7 +36,7 @@ export default function LessonScreen() {
             </Text>
           </View>
 
-          {motivationMessage ? (
+          {motivationMessage && session.phase === 'intro' ? (
             <View style={styles.messageCard}>
               <Text style={styles.messageLabel}>Motivation</Text>
               <Text style={styles.messageBody} testID="lesson.motivation.message">
@@ -41,18 +45,32 @@ export default function LessonScreen() {
             </View>
           ) : null}
 
-          <View style={styles.messageCard}>
-            <Text style={styles.messageLabel}>
-              {session.phase === 'summary' ? 'Reflection' : 'Teacher'}
-            </Text>
-            <Text style={styles.messageBody} testID="lesson.teacher.message">
-              {session.phase === 'summary' && reflectionMessage
-                ? reflectionMessage
-                : teacherMessage}
-            </Text>
-          </View>
+          {!isCompleted ? (
+            <View style={styles.messageCard}>
+              <Text style={styles.messageLabel}>
+                {isExercise ? 'Exercise' : isSummary ? 'Reflection' : 'Teacher'}
+              </Text>
+              <Text
+                style={styles.messageBody}
+                testID={isExercise ? 'lesson.exercise.prompt' : 'lesson.teacher.message'}
+              >
+                {isSummary && reflectionMessage ? reflectionMessage : teacherMessage}
+              </Text>
+            </View>
+          ) : null}
 
-          {session.phase !== 'completed' ? (
+          {isExercise ? (
+            <SessionButton
+              label="Submit answer"
+              loading={isLoading}
+              onPress={() => {
+                void advancePhase();
+              }}
+              testID="lesson.exercise.submit"
+            />
+          ) : null}
+
+          {!isCompleted && !isExercise ? (
             <SessionButton
               label={session.phase === 'intro' ? 'Start practice' : 'Continue'}
               loading={isLoading}
@@ -61,11 +79,13 @@ export default function LessonScreen() {
               }}
               testID="lesson.advance"
             />
-          ) : (
+          ) : null}
+
+          {isCompleted ? (
             <Text style={styles.completed} testID="lesson.summary.done">
               Session complete. Great work!
             </Text>
-          )}
+          ) : null}
         </>
       ) : (
         <>

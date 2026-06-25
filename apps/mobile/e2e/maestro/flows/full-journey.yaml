@@ -1,0 +1,5 @@
+appId: com.cognilearn.app
+---
+- runFlow: onboarding.yaml
+- runFlow: smoke.yaml
+- runFlow: lesson-full.yaml

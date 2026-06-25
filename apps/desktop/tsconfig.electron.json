@@ -1,0 +1,11 @@
+{
+  "extends": "@cognilearn/tsconfig/node.json",
+  "compilerOptions": {
+    "outDir": "electron-dist",
+    "rootDir": ".",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "noEmit": false
+  },
+  "include": ["electron/**/*.ts", "src/desktop-services.ts", "src/lesson-facade.ts", "src/desktop-services-types.ts"]
+}
