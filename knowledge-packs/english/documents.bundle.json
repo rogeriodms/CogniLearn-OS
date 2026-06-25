@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "packId": "english@1.0.0",
+  "documents": [
+    {
+      "documentId": "doc-alphabet-01",
+      "relativePath": "alphabet/doc-alphabet-01.md",
+      "title": "The English Alphabet",
+      "content": "# The English Alphabet\n\nThe English alphabet has **26 letters**: A to Z.\n\n## Letter groups\n\n**A–E:** A, B, C, D, E  \n**F–J:** F, G, H, I, J  \n**K–O:** K, L, M, N, O  \n**P–T:** P, Q, R, S, T  \n**U–Z:** U, V, W, X, Y, Z\n\n## Pronunciation note\n\nEnglish letters can sound different from Portuguese. For example:\n\n- **H** is often silent: *hour* sounds like \"our\"\n- **R** in American English is stronger than in Brazilian Portuguese\n- **W** is called \"double-u\", not \"double-v\"\n\nPractice spelling your name aloud: *My name is Ana. A-N-A.*\n",
+      "domain": "alphabet"
+    },
+    {
+      "documentId": "doc-articles-a-an-the",
+      "relativePath": "grammar/doc-articles-a-an-the.md",
+      "title": "Articles: a, an, the",
+      "content": "# Articles: a, an, the\n\n## Indefinite articles — a / an\n\nUse **a** before consonant sounds: a book, a university (sounds like \"yoo\")  \nUse **an** before vowel sounds: an apple, an hour (silent h)\n\n## Definite article — the\n\nUse **the** when the listener knows which thing you mean:\n\n- **The** sun is bright. (there is only one sun)\n- I read **the** book you recommended. (specific book)\n\n## Zero article\n\nNo article with:\n\n- Plural generalizations: I like **cats**.\n- Uncountable nouns: I drink **water**.\n- Most country names: I live in **Brazil**.\n\n## Tips for Portuguese speakers\n\nPortuguese often uses articles where English does not. Compare:\n\n- PT: *Eu gosto do futebol.* → EN: I like **football** (no \"the\")\n",
+      "domain": "grammar"
+    },
+    {
+      "documentId": "doc-present-simple-he-she",
+      "relativePath": "grammar/doc-present-simple-he-she.md",
+      "title": "Present Simple — He, She, It",
+      "content": "# Present Simple — He, She, It\n\n## Third person singular\n\nWith **he**, **she**, and **it**, add **-s** or **-es** to the base verb.\n\n- She **work**s in London.\n- He **play**s football.\n- It **rain**s a lot here.\n\n## Spelling rules\n\n| Pattern | Example |\n|---------|---------|\n| Most verbs | work → works |\n| -s, -ss, -sh, -ch, -x, -o | watch → watches, go → goes |\n| consonant + y | study → studies, try → tries |\n| vowel + y | play → plays |\n\n## For Portuguese speakers\n\nPortuguese does not add -s to verbs. Do not say *\"She work\"* — always add **-s** for he/she/it.\n\n## Practice\n\n1. He (live) ___ in Porto.\n2. She (study) ___ English every day.\n3. It (cost) ___ ten euros.\n\n**Answers:** lives, studies, costs\n",
+      "domain": "grammar"
+    },
+    {
+      "documentId": "doc-present-simple-intro",
+      "relativePath": "grammar/doc-present-simple-intro.md",
+      "title": "Present Simple — Introduction",
+      "content": "# Present Simple — Introduction\n\n## What is the Present Simple?\n\nWe use the **present simple** for:\n\n1. **Habits and routines** — I wake up at 7 every day.\n2. **General truths** — Water boils at 100°C.\n3. **Permanent situations** — She lives in São Paulo.\n\n## Affirmative forms\n\n| Subject | Form | Example |\n|---------|------|---------|\n| I / You / We / They | base verb | I work, they play |\n| He / She / It | verb + **s/es** | She works, he goes |\n\n### Spelling rules for he/she/it\n\n- Most verbs: add **-s** → work → works\n- Verbs ending in -ch, -sh, -ss, -x, -o: add **-es** → watch → watches\n- Verbs ending in consonant + y: change y to **-ies** → study → studies\n\n## Common mistakes (Portuguese speakers)\n\n❌ *She work every day.*  \n✅ **She works every day.**\n\n❌ *He don't like coffee.*  \n✅ **He doesn't like coffee.**\n\nIn Portuguese the present tense is often the same for all persons. English **always** marks third person singular with **-s**.\n\n## Vocabulary for routines\n\n- wake up, get up, have breakfast\n- go to work / go to school\n- have lunch, have dinner\n- go to bed\n",
+      "domain": "grammar"
+    },
+    {
+      "documentId": "doc-present-simple-negatives",
+      "relativePath": "grammar/doc-present-simple-negatives.md",
+      "title": "Present Simple — Negative Sentences",
+      "content": "# Present Simple — Negative Sentences\n\n## Structure\n\nUse **do not (don't)** with I, you, we, they.\n\nUse **does not (doesn't)** with he, she, it.\n\n- I **don't** like coffee.\n- She **doesn't** speak French.\n- They **don't** live here.\n\n## Important rule\n\nAfter **doesn't**, use the **base verb** (no -s):\n\n- ✓ She doesn't **work** on Sundays.\n- ✗ She doesn't **works** on Sundays.\n\n## Short answers\n\n| Question | Yes | No |\n|----------|-----|-----|\n| Do you like pizza? | Yes, I do. | No, I don't. |\n| Does he play tennis? | Yes, he does. | No, he doesn't. |\n\n## Examples in context\n\n- I don't understand this exercise.\n- He doesn't have a car.\n- We don't watch TV in the morning.\n",
+      "domain": "grammar"
+    },
+    {
+      "documentId": "doc-greetings-01",
+      "relativePath": "greetings/doc-greetings-01.md",
+      "title": "English Greetings — A1",
+      "content": "# English Greetings — A1\n\n## Hello and Hi\n\n**Hello** is the most common greeting in English. It works in almost any situation.\n\n- **Hi** — informal, friendly\n- **Hello** — neutral, works everywhere\n- **Hey** — very informal, friends only\n\n### Examples\n\n- Hello! How are you?\n- Hi, nice to see you!\n- Hey, what's up?\n\n## Goodbye\n\n- **Goodbye** — formal or neutral\n- **Bye** — informal\n- **See you later** — when you will meet again\n- **See you tomorrow** — specific time\n\n### Time-of-day greetings\n\n| Time | Greeting |\n|------|----------|\n| Morning | Good morning |\n| Afternoon | Good afternoon |\n| Evening | Good evening |\n| Night | Good night (when leaving) |\n\n## Polite expressions\n\n- **Please** — por favor\n- **Thank you / Thanks** — obrigado(a)\n- **You're welcome** — de nada\n- **Sorry / Excuse me** — desculpe / com licença\n\n## For Portuguese speakers\n\nIn Portuguese we say \"Oi\" casually — in English use **Hi** or **Hey**, not a direct translation of \"Oi\" in formal settings.\n",
+      "domain": "greetings"
+    },
+    {
+      "documentId": "doc-intro-basics",
+      "relativePath": "introductions/doc-intro-basics.md",
+      "title": "Introducing Yourself",
+      "content": "# Introducing Yourself\n\n## Basic introduction\n\n- **My name is** Maria. / **I'm** Maria.\n- **I'm from** Brazil.\n- **I'm** Brazilian.\n- **I'm** a student. / **I work as** a developer.\n- **Nice to meet you.** / **Pleased to meet you.**\n\n## Asking about others\n\n- What's your name?\n- Where are you from?\n- How old are you?\n- What do you do?\n\n## Spelling your name\n\n- Can you spell that, please?\n- How do you spell your surname?\n\nExample: *My surname is Silva. S-I-L-V-A.*\n\n## Introducing someone else\n\n- This is my friend Carlos.\n- Meet my colleague Ana.\n- Have you met David?\n",
+      "domain": "introductions"
+    },
+    {
+      "documentId": "doc-listening-greetings",
+      "relativePath": "listening-basics/doc-listening-greetings.md",
+      "title": "Listening: Greetings",
+      "content": "# Listening: Greetings\n\n## What to listen for\n\nWhen you hear greetings in English, focus on:\n\n1. **The greeting word** — Hello, Hi, Good morning\n2. **The response** — Fine, thanks. And you?\n3. **The tone** — formal vs informal\n\n## Common dialogues\n\n**Dialogue 1 — Informal**\n- A: Hi! How are you?\n- B: I'm good, thanks. And you?\n- A: Great!\n\n**Dialogue 2 — Formal**\n- A: Good morning, Mr. Silva.\n- B: Good morning. How are you today?\n- A: Very well, thank you.\n\n## Listening tips\n\n- **How are you?** often sounds like *\"Howarya?\"* in fast speech.\n- **Thank you** can sound like *\"Thanks\"* or *\"Thank ya\"*.\n\n## Practice activity\n\nListen for these phrases and write them down:\n\n1. Nice to meet you\n2. See you later\n3. Have a good day\n",
+      "domain": "listening-basics"
+    },
+    {
+      "documentId": "doc-numbers-1-100",
+      "relativePath": "numbers-dates/doc-numbers-1-100.md",
+      "title": "Numbers and Dates — A1",
+      "content": "# Numbers and Dates — A1\n\n## Numbers 1–20\n\n1 one, 2 two, 3 three, 4 four, 5 five  \n6 six, 7 seven, 8 eight, 9 nine, 10 ten  \n11 eleven, 12 twelve, 13 thirteen, 14 fourteen, 15 fifteen  \n16 sixteen, 17 seventeen, 18 eighteen, 19 nineteen, 20 twenty\n\n## Tens: 21–100\n\n21 twenty-one, 30 thirty, 40 forty, 50 fifty  \n60 sixty, 70 seventy, 80 eighty, 90 ninety, 100 one hundred\n\n## Days and months\n\n**Days:** Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday\n\n**Months:** January, February, March, April, May, June, July, August, September, October, November, December\n\n## Telling time\n\n- 3:00 — It's three o'clock\n- 3:15 — It's quarter past three\n- 3:30 — It's half past three\n- 3:45 — It's quarter to four\n\n## Prepositions of time\n\n- **in** — in January, in 2025, in the morning\n- **on** — on Monday, on my birthday\n- **at** — at 3 o'clock, at night, at noon\n",
+      "domain": "numbers-dates"
+    },
+    {
+      "documentId": "doc-speaking-intro-self",
+      "relativePath": "speaking-prompts/doc-speaking-intro-self.md",
+      "title": "Speaking: Introduce Yourself",
+      "content": "# Speaking: Introduce Yourself\n\n## Key phrases\n\n- **My name is** Maria. / **I'm** Maria.\n- **I'm from** Brazil. / **I come from** São Paulo.\n- **I'm** a student. / **I work as** a nurse.\n- **Nice to meet you.** / **Pleased to meet you.**\n\n## Full introduction model\n\n> Hello! My name is João. I'm from Brazil. I'm a software developer. Nice to meet you!\n\n## Follow-up questions\n\nAfter introducing yourself, ask:\n\n- What do you do?\n- Where are you from?\n- Do you live here?\n\n## Pronunciation focus\n\n- **I'm** — sounds like *\"aim\"*\n- **from** — the /r/ is soft in British English\n- Stress your **name** clearly when spelling it\n\n## Roleplay prompt\n\nImagine you meet a new colleague. Introduce yourself in 4–5 sentences. Include: name, origin, job, and one hobby.\n",
+      "domain": "speaking-prompts"
+    },
+    {
+      "documentId": "doc-vocab-colors",
+      "relativePath": "vocabulary-daily/doc-vocab-colors.md",
+      "title": "Colors in English",
+      "content": "# Colors in English\n\n## Basic colors\n\n| Color | Example |\n|-------|---------|\n| red | a red car |\n| blue | the blue sky |\n| green | green grass |\n| yellow | a yellow banana |\n| black | black shoes |\n| white | white shirt |\n| orange | an orange jacket |\n| purple | purple flowers |\n| pink | a pink dress |\n| brown | brown eyes |\n| gray / grey | a gray cat |\n\n## Using colors\n\nColors come **before** the noun in English:\n\n- a **red** apple (not *an apple red*)\n- the **blue** door\n\n## Questions\n\n- What color is your bag? — It's **black**.\n- What is your favorite color? — My favorite color is **green**.\n\n## Spelling note\n\nBritish English: **grey** | American English: **gray** — both are correct.\n",
+      "domain": "vocabulary-daily"
+    },
+    {
+      "documentId": "doc-vocab-family-nuclear",
+      "relativePath": "vocabulary-daily/doc-vocab-family-nuclear.md",
+      "title": "Nuclear Family Vocabulary",
+      "content": "# Nuclear Family Vocabulary\n\n## Core words\n\n| English | Portuguese |\n|---------|------------|\n| mother / mom | mãe |\n| father / dad | pai |\n| sister | irmã |\n| brother | irmão |\n| son | filho |\n| daughter | filha |\n| parents | pais |\n| children | filhos |\n\n## Example sentences\n\n- My **mother** is a teacher.\n- I have one **brother** and two **sisters**.\n- Her **parents** live in Lisbon.\n- They have three **children**.\n\n## Possessives\n\n- my mother → **my** mom\n- his sister → **his** sister\n- their parents → **their** parents\n\n## Speaking practice\n\nDescribe your family: *I have a small family. My father is… My mother is…*\n",
+      "domain": "vocabulary-daily"
+    }
+  ]
+}

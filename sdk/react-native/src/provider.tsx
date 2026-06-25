@@ -4,7 +4,7 @@ import { useContext, useEffect, useMemo, useState } from 'react';
 import { createLearnerId } from '@cognilearn/shared';
 
 import { bootstrapCogniLearn, createCogniLearnServices } from './bootstrap.js';
-import type { BootstrapPhase, CogniLearnConfig, CogniLearnContextValue } from './context-types.js';
+import type { BootstrapPhase, CogniLearnConfig, CogniLearnContextValue, ResolvedCogniLearnConfig } from './context-types.js';
 import { CogniLearnContext, useCogniLearnContext } from './context.js';
 import { openCogniLearnDatabase } from './sqlite/connection.js';
 
@@ -19,13 +19,21 @@ export function CogniLearnProvider({ children, config = {} }: CogniLearnProvider
   const [contextValue, setContextValue] = useState<CogniLearnContextValue | null>(null);
 
   const resolvedConfig = useMemo(
-    () => ({
+    (): ResolvedCogniLearnConfig => ({
       locale: config.locale ?? 'pt-PT',
       dbName: config.dbName ?? 'cognilearn.db',
       learnerId: config.learnerId ?? DEFAULT_LEARNER_ID,
+      llmMode: config.llmMode ?? 'mock',
       ...(config.displayName !== undefined ? { displayName: config.displayName } : {}),
+      ...(config.modelPath !== undefined ? { modelPath: config.modelPath } : {}),
+      ...(config.contextSize !== undefined ? { contextSize: config.contextSize } : {}),
+      ...(config.nGpuLayers !== undefined ? { nGpuLayers: config.nGpuLayers } : {}),
+      ...(config.englishPackPath !== undefined ? { englishPackPath: config.englishPackPath } : {}),
+      ...(config.useBundledEnglishPack !== undefined
+        ? { useBundledEnglishPack: config.useBundledEnglishPack }
+        : {}),
     }),
-    [config.dbName, config.displayName, config.learnerId, config.locale],
+    [config],
   );
 
   useEffect(() => {
@@ -34,8 +42,9 @@ export function CogniLearnProvider({ children, config = {} }: CogniLearnProvider
     (async () => {
       setPhase('bootstrapping');
       try {
-        const { db, services } = await bootstrapCogniLearn(() =>
-          openCogniLearnDatabase(resolvedConfig.dbName),
+        const { db, services } = await bootstrapCogniLearn(
+          () => openCogniLearnDatabase(resolvedConfig.dbName),
+          resolvedConfig,
         );
 
         if (cancelled) {
@@ -57,9 +66,10 @@ export function CogniLearnProvider({ children, config = {} }: CogniLearnProvider
 
         const bootstrapError =
           cause instanceof Error ? cause : new Error('Failed to bootstrap CogniLearn');
+        const fallbackServices = await createCogniLearnServices();
         setContextValue({
           config: resolvedConfig,
-          services: createCogniLearnServices(),
+          services: fallbackServices,
           db: {
             db: null as never,
             exec: async () => {

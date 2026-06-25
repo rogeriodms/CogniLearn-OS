@@ -13,7 +13,7 @@ export type { RagContextResult, RagQueryRequest, RankedChunk } from '@cognilearn
 
 export type { CogniLearnServices } from './bootstrap.js';
 export type { SqliteConnection } from './sqlite/connection.js';
-export type { CogniLearnConfig, CogniLearnContextValue, BootstrapPhase } from './context-types.js';
+export type { CogniLearnConfig, CogniLearnContextValue, BootstrapPhase, ResolvedCogniLearnConfig } from './context-types.js';
 
 export interface DigitalTwinSnapshot {
   readonly learnerId: LearnerId;

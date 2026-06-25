@@ -26,3 +26,13 @@ export {
 
 export { PackImporter, resolveEnglishPackPath } from './import/pack-importer.js';
 export type { PackImporterOptions } from './import/pack-importer.js';
+export {
+  loadKnowledgePackFromBundle,
+  loadKnowledgePackFromBundleFile,
+} from './import/pack-bundle-loader.js';
+export type {
+  LoadKnowledgePackFromBundleInput,
+  PackBundleFile,
+} from './import/pack-bundle-loader.js';
+export { loadPackDocuments } from './import/pack-document-loader.js';
+export type { PackDocument } from './domain/types.js';

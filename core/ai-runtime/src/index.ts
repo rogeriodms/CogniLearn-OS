@@ -25,6 +25,19 @@ export type {
 
 export type { ILLMProvider } from './ports/illm-provider.js';
 export { MockLLMProvider } from './infrastructure/mock-llm-provider.js';
+export {
+  LlamaCppProvider,
+  isLlamaCppAvailable,
+} from './infrastructure/llama-cpp-provider.js';
+export type { LlamaCppProviderOptions } from './infrastructure/llama-cpp-provider.js';
+export {
+  createLLMProvider,
+  createLLMProviderAuto,
+  resolveDefaultModelPath,
+  resolveLLMMode,
+  DEFAULT_MODEL_FILENAME,
+} from './application/llm-provider-factory.js';
+export type { LLMProviderConfig, LLMRuntimeMode } from './application/llm-provider-factory.js';
 export { ContextManager } from './context/context-manager.js';
 export { InferencePipeline } from './application/inference-pipeline.js';
 export { AgentRouter } from './application/agent-router.js';

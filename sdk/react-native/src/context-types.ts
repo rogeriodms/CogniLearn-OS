@@ -1,4 +1,5 @@
 import type { LearnerId } from '@cognilearn/shared';
+import type { LLMRuntimeMode } from '@cognilearn/ai-runtime';
 
 import type { CogniLearnServices } from './bootstrap.js';
 import type { SqliteConnection } from './sqlite/connection.js';
@@ -8,11 +9,27 @@ export interface CogniLearnConfig {
   readonly learnerId?: LearnerId;
   readonly displayName?: string;
   readonly dbName?: string;
+  /** LLM runtime: mock (default) or llama-cpp for local GGUF */
+  readonly llmMode?: LLMRuntimeMode;
+  readonly modelPath?: string;
+  readonly contextSize?: number;
+  readonly nGpuLayers?: number;
+  /** Path to english knowledge pack directory */
+  readonly englishPackPath?: string;
+  /** Load embedded English pack (default on React Native) */
+  readonly useBundledEnglishPack?: boolean;
 }
 
+export type ResolvedCogniLearnConfig = Required<Pick<CogniLearnConfig, 'locale' | 'dbName' | 'llmMode'>> &
+  Pick<
+    CogniLearnConfig,
+    'displayName' | 'modelPath' | 'contextSize' | 'nGpuLayers' | 'englishPackPath'
+  > & {
+    readonly learnerId: LearnerId;
+  };
+
 export interface CogniLearnContextValue {
-  readonly config: Required<Pick<CogniLearnConfig, 'locale' | 'dbName'>> &
-    Pick<CogniLearnConfig, 'displayName'> & { readonly learnerId: LearnerId };
+  readonly config: ResolvedCogniLearnConfig;
   readonly services: CogniLearnServices;
   readonly db: SqliteConnection;
   readonly isReady: boolean;

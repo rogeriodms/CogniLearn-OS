@@ -13,9 +13,9 @@ const DEFAULT_RESPONSES: Record<string, MockResponseFactory> = {
     text: JSON.stringify({
       sessionId: 'mock-session',
       phases: [
-        { type: 'warmup', durationMin: 5, topics: ['english:greetings'] },
-        { type: 'lesson', durationMin: 15, topics: ['english:verb-to-be'], style: 'socratic' },
-        { type: 'practice', durationMin: 10, topics: ['english:verb-to-be'], exerciseCount: 3 },
+        { type: 'warmup', durationMin: 5, topics: ['english:greet-hello'] },
+        { type: 'lesson', durationMin: 15, topics: ['english:present-simple-intro'], style: 'socratic' },
+        { type: 'practice', durationMin: 10, topics: ['english:present-simple-intro'], exerciseCount: 3 },
       ],
       rationale: 'Balanced warmup, lesson, and practice based on mastery.',
       difficultyLevel: 0.4,
@@ -32,7 +32,7 @@ const DEFAULT_RESPONSES: Record<string, MockResponseFactory> = {
       correctAnswer: 'is',
       explanation: 'Third person singular uses "is".',
       difficulty: 0.3,
-      topicId: 'english:verb-to-be',
+      topicId: 'english:present-simple-intro',
       hints: ['Think about subject-verb agreement.'],
     }),
     tokensUsed: 95,
@@ -73,7 +73,7 @@ const DEFAULT_RESPONSES: Record<string, MockResponseFactory> = {
       {
         type: 'semantic',
         content: 'Student understands present forms of verb to be.',
-        conceptIds: ['english:verb-to-be'],
+        conceptIds: ['english:present-simple-intro'],
         confidence: 0.85,
         salience: 0.7,
       },

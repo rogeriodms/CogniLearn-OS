@@ -47,6 +47,7 @@ export interface ConceptNode {
   difficulty: ConceptDifficulty;
   bloomLevel: BloomLevel;
   prerequisites?: string[];
+  domain?: string;
 }
 
 export interface ConceptsFile {
@@ -66,5 +67,14 @@ export interface ConceptGraph {
 export interface LoadedKnowledgePack {
   manifest: KnowledgePackManifest;
   graph: ConceptGraph;
+  documents: PackDocument[];
   packPath: string;
+}
+
+export interface PackDocument {
+  documentId: string;
+  relativePath: string;
+  title: string;
+  content: string;
+  domain: string;
 }

@@ -3,84 +3,1435 @@
   "packId": "english@1.0.0",
   "concepts": [
     {
-      "id": "english:greetings",
-      "slug": "greetings",
-      "label": "Greetings",
-      "description": "Basic hello, goodbye, and polite introductions",
+      "id": "english:alphabet-basics",
+      "slug": "alphabet-basics",
+      "label": "English Alphabet Overview",
+      "description": "Recognize and pronounce the 26 letters",
       "difficulty": "beginner",
-      "bloomLevel": "remember"
+      "bloomLevel": "remember",
+      "domain": "alphabet-basics"
     },
     {
-      "id": "english:personal-pronouns",
-      "slug": "personal-pronouns",
-      "label": "Personal Pronouns",
-      "description": "I, you, he, she, it, we, they",
+      "id": "english:letter-a-e",
+      "slug": "letter-a-e",
+      "label": "Letters A–E",
+      "description": "Letters A through E with sounds",
       "difficulty": "beginner",
-      "bloomLevel": "remember"
+      "bloomLevel": "remember",
+      "domain": "alphabet-basics",
+      "prerequisites": [
+        "english:alphabet-basics"
+      ]
     },
     {
-      "id": "english:verb-to-be",
-      "slug": "verb-to-be",
-      "label": "Verb To Be",
-      "description": "Present simple forms: am, is, are",
+      "id": "english:letter-f-j",
+      "slug": "letter-f-j",
+      "label": "Letters F–J",
+      "description": "Letters F through J with sounds",
       "difficulty": "beginner",
-      "bloomLevel": "understand"
+      "bloomLevel": "remember",
+      "domain": "alphabet-basics",
+      "prerequisites": [
+        "english:letter-a-e"
+      ]
     },
     {
-      "id": "english:articles",
-      "slug": "articles",
-      "label": "Articles",
-      "description": "Definite and indefinite articles: a, an, the",
+      "id": "english:letter-k-o",
+      "slug": "letter-k-o",
+      "label": "Letters K–O",
+      "description": "Letters K through O with sounds",
       "difficulty": "beginner",
-      "bloomLevel": "understand"
+      "bloomLevel": "remember",
+      "domain": "alphabet-basics",
+      "prerequisites": [
+        "english:letter-f-j"
+      ]
     },
     {
-      "id": "english:plural-nouns",
-      "slug": "plural-nouns",
-      "label": "Plural Nouns",
-      "description": "Regular plural forms and common exceptions",
+      "id": "english:letter-p-t",
+      "slug": "letter-p-t",
+      "label": "Letters P–T",
+      "description": "Letters P through T with sounds",
       "difficulty": "beginner",
-      "bloomLevel": "apply"
+      "bloomLevel": "remember",
+      "domain": "alphabet-basics",
+      "prerequisites": [
+        "english:letter-k-o"
+      ]
     },
     {
-      "id": "english:present-simple",
-      "slug": "present-simple",
-      "label": "Present Simple",
-      "description": "Habits and general truths in present simple",
+      "id": "english:letter-u-z",
+      "slug": "letter-u-z",
+      "label": "Letters U–Z",
+      "description": "Letters U through Z with sounds",
       "difficulty": "beginner",
-      "bloomLevel": "apply"
+      "bloomLevel": "remember",
+      "domain": "alphabet-basics",
+      "prerequisites": [
+        "english:letter-p-t"
+      ]
     },
     {
-      "id": "english:question-words",
-      "slug": "question-words",
-      "label": "Question Words",
-      "description": "Who, what, where, when, why, how",
+      "id": "english:phonics-vowels",
+      "slug": "phonics-vowels",
+      "label": "Vowel Sounds",
+      "description": "Short and long vowel sounds",
       "difficulty": "beginner",
-      "bloomLevel": "understand"
+      "bloomLevel": "understand",
+      "domain": "alphabet-basics",
+      "prerequisites": [
+        "english:letter-u-z"
+      ]
     },
     {
-      "id": "english:numbers-1-20",
-      "slug": "numbers-1-20",
-      "label": "Numbers 1-20",
-      "description": "Cardinal numbers from one to twenty",
+      "id": "english:phonics-consonants",
+      "slug": "phonics-consonants",
+      "label": "Consonant Sounds",
+      "description": "Common consonant sounds in English",
       "difficulty": "beginner",
-      "bloomLevel": "remember"
+      "bloomLevel": "understand",
+      "domain": "alphabet-basics",
+      "prerequisites": [
+        "english:phonics-vowels"
+      ]
     },
     {
-      "id": "english:colors",
-      "slug": "colors",
+      "id": "english:greet-hello",
+      "slug": "greet-hello",
+      "label": "Saying Hello",
+      "description": "Hello and hi in formal and informal contexts",
+      "difficulty": "beginner",
+      "bloomLevel": "remember",
+      "domain": "greetings"
+    },
+    {
+      "id": "english:greet-goodbye",
+      "slug": "greet-goodbye",
+      "label": "Saying Goodbye",
+      "description": "Goodbye, bye, see you later",
+      "difficulty": "beginner",
+      "bloomLevel": "remember",
+      "domain": "greetings",
+      "prerequisites": [
+        "english:phonics-consonants"
+      ]
+    },
+    {
+      "id": "english:greet-how-are-you",
+      "slug": "greet-how-are-you",
+      "label": "How Are You?",
+      "description": "Asking and answering how are you",
+      "difficulty": "beginner",
+      "bloomLevel": "understand",
+      "domain": "greetings",
+      "prerequisites": [
+        "english:phonics-consonants"
+      ]
+    },
+    {
+      "id": "english:greet-responses",
+      "slug": "greet-responses",
+      "label": "Responses to Greetings",
+      "description": "Fine, thanks, and you?",
+      "difficulty": "beginner",
+      "bloomLevel": "understand",
+      "domain": "greetings",
+      "prerequisites": [
+        "english:phonics-consonants"
+      ]
+    },
+    {
+      "id": "english:formal-greetings",
+      "slug": "formal-greetings",
+      "label": "Formal Greetings",
+      "description": "Good morning, good afternoon, sir/madam",
+      "difficulty": "beginner",
+      "bloomLevel": "understand",
+      "domain": "greetings",
+      "prerequisites": [
+        "english:phonics-consonants"
+      ]
+    },
+    {
+      "id": "english:informal-greetings",
+      "slug": "informal-greetings",
+      "label": "Informal Greetings",
+      "description": "Hey, what's up, how's it going",
+      "difficulty": "beginner",
+      "bloomLevel": "understand",
+      "domain": "greetings",
+      "prerequisites": [
+        "english:phonics-consonants"
+      ]
+    },
+    {
+      "id": "english:greet-time-of-day",
+      "slug": "greet-time-of-day",
+      "label": "Time-of-Day Greetings",
+      "description": "Good morning, afternoon, evening, night",
+      "difficulty": "beginner",
+      "bloomLevel": "understand",
+      "domain": "greetings",
+      "prerequisites": [
+        "english:phonics-consonants"
+      ]
+    },
+    {
+      "id": "english:greet-introduction-bridge",
+      "slug": "greet-introduction-bridge",
+      "label": "Greetings Before Introductions",
+      "description": "Transition from hello to introductions",
+      "difficulty": "intermediate",
+      "bloomLevel": "apply",
+      "domain": "greetings",
+      "prerequisites": [
+        "english:phonics-consonants"
+      ]
+    },
+    {
+      "id": "english:greet-polite-expressions",
+      "slug": "greet-polite-expressions",
+      "label": "Please, Thank You, Sorry",
+      "description": "Polite expressions in daily use",
+      "difficulty": "intermediate",
+      "bloomLevel": "apply",
+      "domain": "greetings",
+      "prerequisites": [
+        "english:phonics-consonants"
+      ]
+    },
+    {
+      "id": "english:greet-meeting-someone",
+      "slug": "greet-meeting-someone",
+      "label": "Meeting Someone New",
+      "description": "Nice to meet you, pleased to meet you",
+      "difficulty": "intermediate",
+      "bloomLevel": "apply",
+      "domain": "greetings",
+      "prerequisites": [
+        "english:phonics-consonants"
+      ]
+    },
+    {
+      "id": "english:greet-phone-basics",
+      "slug": "greet-phone-basics",
+      "label": "Phone Greetings",
+      "description": "Hello on the phone, who is calling",
+      "difficulty": "intermediate",
+      "bloomLevel": "apply",
+      "domain": "greetings",
+      "prerequisites": [
+        "english:phonics-consonants"
+      ]
+    },
+    {
+      "id": "english:greet-cultural-notes",
+      "slug": "greet-cultural-notes",
+      "label": "Cultural Notes UK vs US",
+      "description": "Differences in greeting culture",
+      "difficulty": "beginner",
+      "bloomLevel": "understand",
+      "domain": "greetings",
+      "prerequisites": [
+        "english:phonics-consonants"
+      ]
+    },
+    {
+      "id": "english:intro-name",
+      "slug": "intro-name",
+      "label": "Introducing Your Name",
+      "description": "My name is…, I am…",
+      "difficulty": "intermediate",
+      "bloomLevel": "apply",
+      "domain": "introductions"
+    },
+    {
+      "id": "english:intro-spell-name",
+      "slug": "intro-spell-name",
+      "label": "Spelling Your Name",
+      "description": "Can you spell that?",
+      "difficulty": "intermediate",
+      "bloomLevel": "apply",
+      "domain": "introductions",
+      "prerequisites": [
+        "english:greet-hello"
+      ]
+    },
+    {
+      "id": "english:intro-age",
+      "slug": "intro-age",
+      "label": "Talking About Age",
+      "description": "I am … years old",
+      "difficulty": "intermediate",
+      "bloomLevel": "apply",
+      "domain": "introductions",
+      "prerequisites": [
+        "english:greet-hello"
+      ]
+    },
+    {
+      "id": "english:intro-origin",
+      "slug": "intro-origin",
+      "label": "Where Are You From?",
+      "description": "I am from Brazil",
+      "difficulty": "intermediate",
+      "bloomLevel": "apply",
+      "domain": "introductions",
+      "prerequisites": [
+        "english:greet-hello"
+      ]
+    },
+    {
+      "id": "english:intro-nationality",
+      "slug": "intro-nationality",
+      "label": "Nationalities",
+      "description": "Brazilian, American, British",
+      "difficulty": "beginner",
+      "bloomLevel": "remember",
+      "domain": "introductions",
+      "prerequisites": [
+        "english:greet-hello"
+      ]
+    },
+    {
+      "id": "english:intro-occupation",
+      "slug": "intro-occupation",
+      "label": "Jobs and Occupations",
+      "description": "I am a student, I work as…",
+      "difficulty": "intermediate",
+      "bloomLevel": "apply",
+      "domain": "introductions",
+      "prerequisites": [
+        "english:greet-hello"
+      ]
+    },
+    {
+      "id": "english:intro-hobbies",
+      "slug": "intro-hobbies",
+      "label": "Hobbies and Interests",
+      "description": "I like reading, I enjoy sports",
+      "difficulty": "intermediate",
+      "bloomLevel": "apply",
+      "domain": "introductions",
+      "prerequisites": [
+        "english:greet-hello"
+      ]
+    },
+    {
+      "id": "english:intro-contact",
+      "slug": "intro-contact",
+      "label": "Email and Phone",
+      "description": "My email is…, my number is…",
+      "difficulty": "intermediate",
+      "bloomLevel": "apply",
+      "domain": "introductions",
+      "prerequisites": [
+        "english:greet-hello"
+      ]
+    },
+    {
+      "id": "english:intro-others",
+      "slug": "intro-others",
+      "label": "Introducing Other People",
+      "description": "This is my friend…",
+      "difficulty": "intermediate",
+      "bloomLevel": "apply",
+      "domain": "introductions",
+      "prerequisites": [
+        "english:greet-hello"
+      ]
+    },
+    {
+      "id": "english:intro-conversation-starters",
+      "slug": "intro-conversation-starters",
+      "label": "Conversation Starters",
+      "description": "What do you do? Where do you live?",
+      "difficulty": "intermediate",
+      "bloomLevel": "apply",
+      "domain": "introductions",
+      "prerequisites": [
+        "english:greet-hello"
+      ]
+    },
+    {
+      "id": "english:numbers-1-10",
+      "slug": "numbers-1-10",
+      "label": "Numbers 1–10",
+      "description": "One to ten",
+      "difficulty": "beginner",
+      "bloomLevel": "remember",
+      "domain": "numbers-dates",
+      "prerequisites": [
+        "english:alphabet-basics"
+      ]
+    },
+    {
+      "id": "english:numbers-11-20",
+      "slug": "numbers-11-20",
+      "label": "Numbers 11–20",
+      "description": "Eleven to twenty",
+      "difficulty": "beginner",
+      "bloomLevel": "remember",
+      "domain": "numbers-dates",
+      "prerequisites": [
+        "english:numbers-1-10"
+      ]
+    },
+    {
+      "id": "english:numbers-21-100",
+      "slug": "numbers-21-100",
+      "label": "Numbers 21–100",
+      "description": "Tens and compound numbers",
+      "difficulty": "beginner",
+      "bloomLevel": "understand",
+      "domain": "numbers-dates",
+      "prerequisites": [
+        "english:numbers-11-20"
+      ]
+    },
+    {
+      "id": "english:numbers-ordinals",
+      "slug": "numbers-ordinals",
+      "label": "Ordinal Numbers",
+      "description": "First, second, third…",
+      "difficulty": "beginner",
+      "bloomLevel": "understand",
+      "domain": "numbers-dates",
+      "prerequisites": [
+        "english:numbers-21-100"
+      ]
+    },
+    {
+      "id": "english:numbers-prices",
+      "slug": "numbers-prices",
+      "label": "Prices and Money",
+      "description": "How much is it? It costs…",
+      "difficulty": "intermediate",
+      "bloomLevel": "apply",
+      "domain": "numbers-dates",
+      "prerequisites": [
+        "english:numbers-ordinals"
+      ]
+    },
+    {
+      "id": "english:dates-days-week",
+      "slug": "dates-days-week",
+      "label": "Days of the Week",
+      "description": "Monday through Sunday",
+      "difficulty": "beginner",
+      "bloomLevel": "remember",
+      "domain": "numbers-dates",
+      "prerequisites": [
+        "english:numbers-prices"
+      ]
+    },
+    {
+      "id": "english:dates-months",
+      "slug": "dates-months",
+      "label": "Months of the Year",
+      "description": "January through December",
+      "difficulty": "beginner",
+      "bloomLevel": "remember",
+      "domain": "numbers-dates",
+      "prerequisites": [
+        "english:dates-days-week"
+      ]
+    },
+    {
+      "id": "english:dates-writing",
+      "slug": "dates-writing",
+      "label": "Writing Dates",
+      "description": "DD/MM vs MM/DD formats",
+      "difficulty": "intermediate",
+      "bloomLevel": "apply",
+      "domain": "numbers-dates",
+      "prerequisites": [
+        "english:dates-months"
+      ]
+    },
+    {
+      "id": "english:dates-birthday",
+      "slug": "dates-birthday",
+      "label": "Birthdays",
+      "description": "When is your birthday?",
+      "difficulty": "intermediate",
+      "bloomLevel": "apply",
+      "domain": "numbers-dates",
+      "prerequisites": [
+        "english:dates-writing"
+      ]
+    },
+    {
+      "id": "english:time-hours",
+      "slug": "time-hours",
+      "label": "Telling Time — Hours",
+      "description": "It is three o'clock",
+      "difficulty": "intermediate",
+      "bloomLevel": "apply",
+      "domain": "numbers-dates",
+      "prerequisites": [
+        "english:dates-birthday"
+      ]
+    },
+    {
+      "id": "english:time-minutes",
+      "slug": "time-minutes",
+      "label": "Telling Time — Minutes",
+      "description": "Half past, quarter to",
+      "difficulty": "intermediate",
+      "bloomLevel": "apply",
+      "domain": "numbers-dates",
+      "prerequisites": [
+        "english:time-hours"
+      ]
+    },
+    {
+      "id": "english:time-am-pm",
+      "slug": "time-am-pm",
+      "label": "AM/PM and 24h",
+      "description": "Morning vs afternoon time",
+      "difficulty": "beginner",
+      "bloomLevel": "understand",
+      "domain": "numbers-dates",
+      "prerequisites": [
+        "english:time-minutes"
+      ]
+    },
+    {
+      "id": "english:time-schedules",
+      "slug": "time-schedules",
+      "label": "Schedules and Appointments",
+      "description": "At what time? On Monday",
+      "difficulty": "intermediate",
+      "bloomLevel": "apply",
+      "domain": "numbers-dates",
+      "prerequisites": [
+        "english:time-am-pm"
+      ]
+    },
+    {
+      "id": "english:dates-prepositions",
+      "slug": "dates-prepositions",
+      "label": "Prepositions of Time",
+      "description": "in, on, at for time expressions",
+      "difficulty": "intermediate",
+      "bloomLevel": "apply",
+      "domain": "numbers-dates",
+      "prerequisites": [
+        "english:time-schedules"
+      ]
+    },
+    {
+      "id": "english:numbers-phone-address",
+      "slug": "numbers-phone-address",
+      "label": "Phone and Addresses",
+      "description": "Phone numbers and street addresses",
+      "difficulty": "intermediate",
+      "bloomLevel": "apply",
+      "domain": "numbers-dates",
+      "prerequisites": [
+        "english:dates-prepositions"
+      ]
+    },
+    {
+      "id": "english:present-simple-intro",
+      "slug": "present-simple-intro",
+      "label": "Present Simple Introduction",
+      "description": "Habits and general truths",
+      "difficulty": "beginner",
+      "bloomLevel": "understand",
+      "domain": "present-simple",
+      "prerequisites": [
+        "english:greet-hello"
+      ]
+    },
+    {
+      "id": "english:present-simple-i-you",
+      "slug": "present-simple-i-you",
+      "label": "I/You + Base Verb",
+      "description": "I work, you study",
+      "difficulty": "intermediate",
+      "bloomLevel": "apply",
+      "domain": "present-simple",
+      "prerequisites": [
+        "english:present-simple-intro"
+      ]
+    },
+    {
+      "id": "english:present-simple-he-she",
+      "slug": "present-simple-he-she",
+      "label": "He/She/It + -s/-es",
+      "description": "She works, he goes",
+      "difficulty": "intermediate",
+      "bloomLevel": "apply",
+      "domain": "present-simple",
+      "prerequisites": [
+        "english:present-simple-i-you"
+      ]
+    },
+    {
+      "id": "english:present-simple-we-they",
+      "slug": "present-simple-we-they",
+      "label": "We/They + Base Verb",
+      "description": "We live, they play",
+      "difficulty": "intermediate",
+      "bloomLevel": "apply",
+      "domain": "present-simple",
+      "prerequisites": [
+        "english:present-simple-he-she"
+      ]
+    },
+    {
+      "id": "english:present-simple-spelling",
+      "slug": "present-simple-spelling",
+      "label": "Spelling Rules -s/-es/-ies",
+      "description": "watch→watches, study→studies",
+      "difficulty": "intermediate",
+      "bloomLevel": "apply",
+      "domain": "present-simple",
+      "prerequisites": [
+        "english:present-simple-we-they"
+      ]
+    },
+    {
+      "id": "english:present-simple-questions",
+      "slug": "present-simple-questions",
+      "label": "Yes/No Questions",
+      "description": "Do you…? Does she…?",
+      "difficulty": "intermediate",
+      "bloomLevel": "apply",
+      "domain": "present-simple",
+      "prerequisites": [
+        "english:present-simple-spelling"
+      ]
+    },
+    {
+      "id": "english:present-simple-wh-questions",
+      "slug": "present-simple-wh-questions",
+      "label": "Wh- Questions",
+      "description": "What do you do? Where does he live?",
+      "difficulty": "intermediate",
+      "bloomLevel": "apply",
+      "domain": "present-simple",
+      "prerequisites": [
+        "english:present-simple-questions"
+      ]
+    },
+    {
+      "id": "english:present-simple-negatives",
+      "slug": "present-simple-negatives",
+      "label": "Negative Sentences",
+      "description": "I do not…, she does not…",
+      "difficulty": "intermediate",
+      "bloomLevel": "apply",
+      "domain": "present-simple",
+      "prerequisites": [
+        "english:present-simple-wh-questions"
+      ]
+    },
+    {
+      "id": "english:present-simple-dont-doesnt",
+      "slug": "present-simple-dont-doesnt",
+      "label": "don't / doesn't",
+      "description": "Contractions in negatives",
+      "difficulty": "intermediate",
+      "bloomLevel": "apply",
+      "domain": "present-simple",
+      "prerequisites": [
+        "english:present-simple-negatives"
+      ]
+    },
+    {
+      "id": "english:present-simple-adverbs",
+      "slug": "present-simple-adverbs",
+      "label": "Adverbs of Frequency",
+      "description": "always, usually, sometimes, never",
+      "difficulty": "intermediate",
+      "bloomLevel": "apply",
+      "domain": "present-simple",
+      "prerequisites": [
+        "english:present-simple-dont-doesnt"
+      ]
+    },
+    {
+      "id": "english:present-simple-routines",
+      "slug": "present-simple-routines",
+      "label": "Daily Routines",
+      "description": "I wake up at 7",
+      "difficulty": "intermediate",
+      "bloomLevel": "apply",
+      "domain": "present-simple",
+      "prerequisites": [
+        "english:present-simple-adverbs"
+      ]
+    },
+    {
+      "id": "english:present-simple-habits",
+      "slug": "present-simple-habits",
+      "label": "Habits and Repeated Actions",
+      "description": "I drink coffee every morning",
+      "difficulty": "intermediate",
+      "bloomLevel": "apply",
+      "domain": "present-simple",
+      "prerequisites": [
+        "english:present-simple-routines"
+      ]
+    },
+    {
+      "id": "english:present-simple-facts",
+      "slug": "present-simple-facts",
+      "label": "General Facts",
+      "description": "The sun rises in the east",
+      "difficulty": "beginner",
+      "bloomLevel": "understand",
+      "domain": "present-simple",
+      "prerequisites": [
+        "english:present-simple-habits"
+      ]
+    },
+    {
+      "id": "english:articles-a-an",
+      "slug": "articles-a-an",
+      "label": "Indefinite Articles a/an",
+      "description": "a book, an apple",
+      "difficulty": "intermediate",
+      "bloomLevel": "apply",
+      "domain": "present-simple",
+      "prerequisites": [
+        "english:present-simple-facts"
+      ]
+    },
+    {
+      "id": "english:articles-the",
+      "slug": "articles-the",
+      "label": "Definite Article the",
+      "description": "the book, the sun",
+      "difficulty": "intermediate",
+      "bloomLevel": "apply",
+      "domain": "present-simple",
+      "prerequisites": [
+        "english:articles-a-an"
+      ]
+    },
+    {
+      "id": "english:articles-zero",
+      "slug": "articles-zero",
+      "label": "Zero Article",
+      "description": "I like music (no article)",
+      "difficulty": "beginner",
+      "bloomLevel": "understand",
+      "domain": "present-simple",
+      "prerequisites": [
+        "english:articles-the"
+      ]
+    },
+    {
+      "id": "english:present-simple-errors",
+      "slug": "present-simple-errors",
+      "label": "Common Mistakes PT Speakers",
+      "description": "Do not add subject pronouns twice",
+      "difficulty": "intermediate",
+      "bloomLevel": "analyze",
+      "domain": "present-simple",
+      "prerequisites": [
+        "english:articles-zero"
+      ]
+    },
+    {
+      "id": "english:present-simple-short-answers",
+      "slug": "present-simple-short-answers",
+      "label": "Short Answers",
+      "description": "Yes, I do. No, she doesn't.",
+      "difficulty": "intermediate",
+      "bloomLevel": "apply",
+      "domain": "present-simple",
+      "prerequisites": [
+        "english:present-simple-errors"
+      ]
+    },
+    {
+      "id": "english:present-simple-contrast-pt",
+      "slug": "present-simple-contrast-pt",
+      "label": "Contrast with Portuguese",
+      "description": "Presente vs present simple",
+      "difficulty": "intermediate",
+      "bloomLevel": "analyze",
+      "domain": "present-simple",
+      "prerequisites": [
+        "english:present-simple-short-answers"
+      ]
+    },
+    {
+      "id": "english:present-simple-review",
+      "slug": "present-simple-review",
+      "label": "Present Simple Review",
+      "description": "Integrated review of present simple",
+      "difficulty": "intermediate",
+      "bloomLevel": "apply",
+      "domain": "present-simple",
+      "prerequisites": [
+        "english:present-simple-contrast-pt"
+      ]
+    },
+    {
+      "id": "english:vocab-wake-up",
+      "slug": "vocab-wake-up",
+      "label": "Morning Routine",
+      "description": "Wake up, brush teeth, get dressed",
+      "difficulty": "beginner",
+      "bloomLevel": "remember",
+      "domain": "vocabulary-daily",
+      "prerequisites": [
+        "english:present-simple-intro"
+      ]
+    },
+    {
+      "id": "english:vocab-meals",
+      "slug": "vocab-meals",
+      "label": "Meals",
+      "description": "Breakfast, lunch, dinner",
+      "difficulty": "beginner",
+      "bloomLevel": "remember",
+      "domain": "vocabulary-daily",
+      "prerequisites": [
+        "english:vocab-wake-up"
+      ]
+    },
+    {
+      "id": "english:vocab-home-rooms",
+      "slug": "vocab-home-rooms",
+      "label": "Rooms in the House",
+      "description": "Kitchen, bedroom, bathroom",
+      "difficulty": "beginner",
+      "bloomLevel": "remember",
+      "domain": "vocabulary-daily",
+      "prerequisites": [
+        "english:vocab-meals"
+      ]
+    },
+    {
+      "id": "english:vocab-home-furniture",
+      "slug": "vocab-home-furniture",
+      "label": "Furniture",
+      "description": "Table, chair, bed, sofa",
+      "difficulty": "beginner",
+      "bloomLevel": "remember",
+      "domain": "vocabulary-daily",
+      "prerequisites": [
+        "english:vocab-home-rooms"
+      ]
+    },
+    {
+      "id": "english:vocab-clothing",
+      "slug": "vocab-clothing",
+      "label": "Clothing",
+      "description": "Shirt, pants, shoes, jacket",
+      "difficulty": "beginner",
+      "bloomLevel": "remember",
+      "domain": "vocabulary-daily",
+      "prerequisites": [
+        "english:vocab-home-furniture"
+      ]
+    },
+    {
+      "id": "english:vocab-colors",
+      "slug": "vocab-colors",
       "label": "Colors",
-      "description": "Basic color vocabulary",
+      "description": "Red, blue, green, yellow…",
       "difficulty": "beginner",
-      "bloomLevel": "remember"
+      "bloomLevel": "remember",
+      "domain": "vocabulary-daily",
+      "prerequisites": [
+        "english:vocab-clothing"
+      ]
     },
     {
-      "id": "english:family-members",
-      "slug": "family-members",
-      "label": "Family Members",
-      "description": "Mother, father, sister, brother, and relatives",
+      "id": "english:vocab-weather",
+      "slug": "vocab-weather",
+      "label": "Weather",
+      "description": "Sunny, rainy, cloudy, hot, cold",
       "difficulty": "beginner",
-      "bloomLevel": "remember"
+      "bloomLevel": "remember",
+      "domain": "vocabulary-daily",
+      "prerequisites": [
+        "english:vocab-colors"
+      ]
+    },
+    {
+      "id": "english:vocab-family-nuclear",
+      "slug": "vocab-family-nuclear",
+      "label": "Nuclear Family",
+      "description": "Mother, father, sister, brother",
+      "difficulty": "beginner",
+      "bloomLevel": "remember",
+      "domain": "vocabulary-daily",
+      "prerequisites": [
+        "english:vocab-weather"
+      ]
+    },
+    {
+      "id": "english:vocab-family-extended",
+      "slug": "vocab-family-extended",
+      "label": "Extended Family",
+      "description": "Grandparents, aunt, uncle, cousin",
+      "difficulty": "beginner",
+      "bloomLevel": "remember",
+      "domain": "vocabulary-daily",
+      "prerequisites": [
+        "english:vocab-family-nuclear"
+      ]
+    },
+    {
+      "id": "english:vocab-food-fruits",
+      "slug": "vocab-food-fruits",
+      "label": "Fruits",
+      "description": "Apple, banana, orange…",
+      "difficulty": "beginner",
+      "bloomLevel": "remember",
+      "domain": "vocabulary-daily",
+      "prerequisites": [
+        "english:vocab-family-extended"
+      ]
+    },
+    {
+      "id": "english:vocab-food-vegetables",
+      "slug": "vocab-food-vegetables",
+      "label": "Vegetables",
+      "description": "Carrot, tomato, potato…",
+      "difficulty": "beginner",
+      "bloomLevel": "remember",
+      "domain": "vocabulary-daily",
+      "prerequisites": [
+        "english:vocab-food-fruits"
+      ]
+    },
+    {
+      "id": "english:vocab-food-drinks",
+      "slug": "vocab-food-drinks",
+      "label": "Drinks",
+      "description": "Water, coffee, tea, juice",
+      "difficulty": "beginner",
+      "bloomLevel": "remember",
+      "domain": "vocabulary-daily",
+      "prerequisites": [
+        "english:vocab-food-vegetables"
+      ]
+    },
+    {
+      "id": "english:vocab-food-restaurant",
+      "slug": "vocab-food-restaurant",
+      "label": "At the Restaurant",
+      "description": "Menu, order, bill, tip",
+      "difficulty": "intermediate",
+      "bloomLevel": "apply",
+      "domain": "vocabulary-daily",
+      "prerequisites": [
+        "english:vocab-food-drinks"
+      ]
+    },
+    {
+      "id": "english:vocab-transport",
+      "slug": "vocab-transport",
+      "label": "Transportation",
+      "description": "Bus, train, car, bike",
+      "difficulty": "beginner",
+      "bloomLevel": "remember",
+      "domain": "vocabulary-daily",
+      "prerequisites": [
+        "english:vocab-food-restaurant"
+      ]
+    },
+    {
+      "id": "english:vocab-travel-airport",
+      "slug": "vocab-travel-airport",
+      "label": "At the Airport",
+      "description": "Check-in, boarding pass, gate",
+      "difficulty": "intermediate",
+      "bloomLevel": "apply",
+      "domain": "vocabulary-daily",
+      "prerequisites": [
+        "english:vocab-transport"
+      ]
+    },
+    {
+      "id": "english:vocab-travel-hotel",
+      "slug": "vocab-travel-hotel",
+      "label": "At the Hotel",
+      "description": "Reservation, room, key",
+      "difficulty": "intermediate",
+      "bloomLevel": "apply",
+      "domain": "vocabulary-daily",
+      "prerequisites": [
+        "english:vocab-travel-airport"
+      ]
+    },
+    {
+      "id": "english:vocab-travel-directions",
+      "slug": "vocab-travel-directions",
+      "label": "Asking for Directions",
+      "description": "Turn left, go straight",
+      "difficulty": "intermediate",
+      "bloomLevel": "apply",
+      "domain": "vocabulary-daily",
+      "prerequisites": [
+        "english:vocab-travel-hotel"
+      ]
+    },
+    {
+      "id": "english:vocab-shopping",
+      "slug": "vocab-shopping",
+      "label": "Shopping",
+      "description": "How much? I would like to buy…",
+      "difficulty": "intermediate",
+      "bloomLevel": "apply",
+      "domain": "vocabulary-daily",
+      "prerequisites": [
+        "english:vocab-travel-directions"
+      ]
+    },
+    {
+      "id": "english:vocab-body-parts",
+      "slug": "vocab-body-parts",
+      "label": "Body Parts",
+      "description": "Head, arm, leg, hand",
+      "difficulty": "beginner",
+      "bloomLevel": "remember",
+      "domain": "vocabulary-daily",
+      "prerequisites": [
+        "english:vocab-shopping"
+      ]
+    },
+    {
+      "id": "english:vocab-health-basics",
+      "slug": "vocab-health-basics",
+      "label": "Health Basics",
+      "description": "Headache, doctor, medicine",
+      "difficulty": "beginner",
+      "bloomLevel": "understand",
+      "domain": "vocabulary-daily",
+      "prerequisites": [
+        "english:vocab-body-parts"
+      ]
+    },
+    {
+      "id": "english:vocab-emotions",
+      "slug": "vocab-emotions",
+      "label": "Feelings and Emotions",
+      "description": "Happy, sad, tired, excited",
+      "difficulty": "beginner",
+      "bloomLevel": "remember",
+      "domain": "vocabulary-daily",
+      "prerequisites": [
+        "english:vocab-health-basics"
+      ]
+    },
+    {
+      "id": "english:vocab-school",
+      "slug": "vocab-school",
+      "label": "School and Education",
+      "description": "Teacher, student, classroom",
+      "difficulty": "beginner",
+      "bloomLevel": "remember",
+      "domain": "vocabulary-daily",
+      "prerequisites": [
+        "english:vocab-emotions"
+      ]
+    },
+    {
+      "id": "english:vocab-workplace",
+      "slug": "vocab-workplace",
+      "label": "Workplace Basics",
+      "description": "Office, meeting, colleague",
+      "difficulty": "beginner",
+      "bloomLevel": "understand",
+      "domain": "vocabulary-daily",
+      "prerequisites": [
+        "english:vocab-school"
+      ]
+    },
+    {
+      "id": "english:vocab-technology",
+      "slug": "vocab-technology",
+      "label": "Technology Vocabulary",
+      "description": "Computer, phone, internet",
+      "difficulty": "beginner",
+      "bloomLevel": "remember",
+      "domain": "vocabulary-daily",
+      "prerequisites": [
+        "english:vocab-workplace"
+      ]
+    },
+    {
+      "id": "english:vocab-plural-nouns",
+      "slug": "vocab-plural-nouns",
+      "label": "Regular Plural Nouns",
+      "description": "cat→cats, box→boxes",
+      "difficulty": "intermediate",
+      "bloomLevel": "apply",
+      "domain": "vocabulary-daily",
+      "prerequisites": [
+        "english:vocab-technology"
+      ]
+    },
+    {
+      "id": "english:listening-greetings",
+      "slug": "listening-greetings",
+      "label": "Listening: Greetings",
+      "description": "Understand hello and goodbye in audio",
+      "difficulty": "beginner",
+      "bloomLevel": "understand",
+      "domain": "listening-basics",
+      "prerequisites": [
+        "english:greet-hello"
+      ]
+    },
+    {
+      "id": "english:listening-numbers",
+      "slug": "listening-numbers",
+      "label": "Listening: Numbers",
+      "description": "Catch numbers in spoken form",
+      "difficulty": "beginner",
+      "bloomLevel": "understand",
+      "domain": "listening-basics",
+      "prerequisites": [
+        "english:listening-greetings"
+      ]
+    },
+    {
+      "id": "english:listening-spelling",
+      "slug": "listening-spelling",
+      "label": "Listening: Spelling Names",
+      "description": "Understand spelled names",
+      "difficulty": "beginner",
+      "bloomLevel": "understand",
+      "domain": "listening-basics",
+      "prerequisites": [
+        "english:listening-numbers"
+      ]
+    },
+    {
+      "id": "english:listening-present-simple",
+      "slug": "listening-present-simple",
+      "label": "Listening: Present Simple",
+      "description": "Hear present simple in dialogues",
+      "difficulty": "beginner",
+      "bloomLevel": "understand",
+      "domain": "listening-basics",
+      "prerequisites": [
+        "english:listening-spelling"
+      ]
+    },
+    {
+      "id": "english:listening-daily-routine",
+      "slug": "listening-daily-routine",
+      "label": "Listening: Daily Routine",
+      "description": "Follow routine descriptions",
+      "difficulty": "beginner",
+      "bloomLevel": "understand",
+      "domain": "listening-basics",
+      "prerequisites": [
+        "english:listening-present-simple"
+      ]
+    },
+    {
+      "id": "english:listening-shopping",
+      "slug": "listening-shopping",
+      "label": "Listening: Shopping Dialog",
+      "description": "Shopping conversations",
+      "difficulty": "beginner",
+      "bloomLevel": "understand",
+      "domain": "listening-basics",
+      "prerequisites": [
+        "english:listening-daily-routine"
+      ]
+    },
+    {
+      "id": "english:listening-directions",
+      "slug": "listening-directions",
+      "label": "Listening: Directions",
+      "description": "Follow spoken directions",
+      "difficulty": "beginner",
+      "bloomLevel": "understand",
+      "domain": "listening-basics",
+      "prerequisites": [
+        "english:listening-shopping"
+      ]
+    },
+    {
+      "id": "english:listening-restaurant",
+      "slug": "listening-restaurant",
+      "label": "Listening: Restaurant",
+      "description": "Order food from audio",
+      "difficulty": "beginner",
+      "bloomLevel": "understand",
+      "domain": "listening-basics",
+      "prerequisites": [
+        "english:listening-directions"
+      ]
+    },
+    {
+      "id": "english:listening-weather-forecast",
+      "slug": "listening-weather-forecast",
+      "label": "Listening: Weather",
+      "description": "Understand weather reports",
+      "difficulty": "beginner",
+      "bloomLevel": "understand",
+      "domain": "listening-basics",
+      "prerequisites": [
+        "english:listening-restaurant"
+      ]
+    },
+    {
+      "id": "english:listening-phone-message",
+      "slug": "listening-phone-message",
+      "label": "Listening: Phone Messages",
+      "description": "Voicemail and messages",
+      "difficulty": "beginner",
+      "bloomLevel": "understand",
+      "domain": "listening-basics",
+      "prerequisites": [
+        "english:listening-weather-forecast"
+      ]
+    },
+    {
+      "id": "english:listening-intonation",
+      "slug": "listening-intonation",
+      "label": "Intonation Patterns",
+      "description": "Rising and falling intonation",
+      "difficulty": "intermediate",
+      "bloomLevel": "analyze",
+      "domain": "listening-basics",
+      "prerequisites": [
+        "english:listening-phone-message"
+      ]
+    },
+    {
+      "id": "english:listening-weak-forms",
+      "slug": "listening-weak-forms",
+      "label": "Weak Forms",
+      "description": "Connected speech reductions",
+      "difficulty": "intermediate",
+      "bloomLevel": "analyze",
+      "domain": "listening-basics",
+      "prerequisites": [
+        "english:listening-intonation"
+      ]
+    },
+    {
+      "id": "english:listening-pause-signals",
+      "slug": "listening-pause-signals",
+      "label": "Discourse Markers",
+      "description": "Well, so, anyway in speech",
+      "difficulty": "beginner",
+      "bloomLevel": "understand",
+      "domain": "listening-basics",
+      "prerequisites": [
+        "english:listening-weak-forms"
+      ]
+    },
+    {
+      "id": "english:listening-main-idea",
+      "slug": "listening-main-idea",
+      "label": "Identifying Main Idea",
+      "description": "Gist comprehension",
+      "difficulty": "intermediate",
+      "bloomLevel": "analyze",
+      "domain": "listening-basics",
+      "prerequisites": [
+        "english:listening-pause-signals"
+      ]
+    },
+    {
+      "id": "english:listening-details",
+      "slug": "listening-details",
+      "label": "Listening for Details",
+      "description": "Specific information in audio",
+      "difficulty": "intermediate",
+      "bloomLevel": "analyze",
+      "domain": "listening-basics",
+      "prerequisites": [
+        "english:listening-main-idea"
+      ]
+    },
+    {
+      "id": "english:speaking-greetings",
+      "slug": "speaking-greetings",
+      "label": "Speaking: Greet Someone",
+      "description": "Produce greetings aloud",
+      "difficulty": "intermediate",
+      "bloomLevel": "apply",
+      "domain": "speaking-prompts",
+      "prerequisites": [
+        "english:greet-hello"
+      ]
+    },
+    {
+      "id": "english:speaking-intro-self",
+      "slug": "speaking-intro-self",
+      "label": "Speaking: Introduce Yourself",
+      "description": "Name, origin, job in speech",
+      "difficulty": "intermediate",
+      "bloomLevel": "apply",
+      "domain": "speaking-prompts",
+      "prerequisites": [
+        "english:speaking-greetings"
+      ]
+    },
+    {
+      "id": "english:speaking-daily-routine",
+      "slug": "speaking-daily-routine",
+      "label": "Speaking: Describe Your Day",
+      "description": "Talk about daily routine",
+      "difficulty": "intermediate",
+      "bloomLevel": "apply",
+      "domain": "speaking-prompts",
+      "prerequisites": [
+        "english:speaking-intro-self"
+      ]
+    },
+    {
+      "id": "english:speaking-family",
+      "slug": "speaking-family",
+      "label": "Speaking: Talk About Family",
+      "description": "Describe family members",
+      "difficulty": "intermediate",
+      "bloomLevel": "apply",
+      "domain": "speaking-prompts",
+      "prerequisites": [
+        "english:speaking-daily-routine"
+      ]
+    },
+    {
+      "id": "english:speaking-likes-dislikes",
+      "slug": "speaking-likes-dislikes",
+      "label": "Speaking: Likes and Dislikes",
+      "description": "I like… I don't like…",
+      "difficulty": "intermediate",
+      "bloomLevel": "apply",
+      "domain": "speaking-prompts",
+      "prerequisites": [
+        "english:speaking-family"
+      ]
+    },
+    {
+      "id": "english:speaking-travel",
+      "slug": "speaking-travel",
+      "label": "Speaking: Travel Plans",
+      "description": "Describe travel intentions",
+      "difficulty": "intermediate",
+      "bloomLevel": "apply",
+      "domain": "speaking-prompts",
+      "prerequisites": [
+        "english:speaking-likes-dislikes"
+      ]
+    },
+    {
+      "id": "english:speaking-food-order",
+      "slug": "speaking-food-order",
+      "label": "Speaking: Order Food",
+      "description": "Order at a restaurant",
+      "difficulty": "intermediate",
+      "bloomLevel": "apply",
+      "domain": "speaking-prompts",
+      "prerequisites": [
+        "english:speaking-travel"
+      ]
+    },
+    {
+      "id": "english:speaking-directions",
+      "slug": "speaking-directions",
+      "label": "Speaking: Give Directions",
+      "description": "Tell someone how to get somewhere",
+      "difficulty": "intermediate",
+      "bloomLevel": "apply",
+      "domain": "speaking-prompts",
+      "prerequisites": [
+        "english:speaking-food-order"
+      ]
+    },
+    {
+      "id": "english:speaking-opinions",
+      "slug": "speaking-opinions",
+      "label": "Speaking: Simple Opinions",
+      "description": "I think… In my opinion…",
+      "difficulty": "intermediate",
+      "bloomLevel": "apply",
+      "domain": "speaking-prompts",
+      "prerequisites": [
+        "english:speaking-directions"
+      ]
+    },
+    {
+      "id": "english:speaking-past-weekend",
+      "slug": "speaking-past-weekend",
+      "label": "Speaking: Last Weekend",
+      "description": "Simple past introduction",
+      "difficulty": "intermediate",
+      "bloomLevel": "apply",
+      "domain": "speaking-prompts",
+      "prerequisites": [
+        "english:speaking-opinions"
+      ]
+    },
+    {
+      "id": "english:pronunciation-th-sounds",
+      "slug": "pronunciation-th-sounds",
+      "label": "Pronunciation: /θ/ and /ð/",
+      "description": "Think, this, that sounds",
+      "difficulty": "intermediate",
+      "bloomLevel": "apply",
+      "domain": "speaking-prompts",
+      "prerequisites": [
+        "english:speaking-past-weekend"
+      ]
+    },
+    {
+      "id": "english:pronunciation-r-l",
+      "slug": "pronunciation-r-l",
+      "label": "Pronunciation: /r/ vs /l/",
+      "description": "Red vs led distinction",
+      "difficulty": "intermediate",
+      "bloomLevel": "apply",
+      "domain": "speaking-prompts",
+      "prerequisites": [
+        "english:pronunciation-th-sounds"
+      ]
+    },
+    {
+      "id": "english:pronunciation-word-stress",
+      "slug": "pronunciation-word-stress",
+      "label": "Word Stress Patterns",
+      "description": "Stress on correct syllable",
+      "difficulty": "intermediate",
+      "bloomLevel": "apply",
+      "domain": "speaking-prompts",
+      "prerequisites": [
+        "english:pronunciation-r-l"
+      ]
+    },
+    {
+      "id": "english:pronunciation-linking",
+      "slug": "pronunciation-linking",
+      "label": "Linking Sounds",
+      "description": "Link words in natural speech",
+      "difficulty": "intermediate",
+      "bloomLevel": "apply",
+      "domain": "speaking-prompts",
+      "prerequisites": [
+        "english:pronunciation-word-stress"
+      ]
+    },
+    {
+      "id": "english:speaking-roleplay-review",
+      "slug": "speaking-roleplay-review",
+      "label": "Roleplay: A2 Scenario",
+      "description": "Integrated speaking scenario",
+      "difficulty": "intermediate",
+      "bloomLevel": "create",
+      "domain": "speaking-prompts",
+      "prerequisites": [
+        "english:pronunciation-linking"
+      ]
     }
   ]
 }

@@ -18,7 +18,7 @@ describe('@cognilearn/sdk-react-native smoke', () => {
 
   it('bootstraps in-process services', async () => {
     const { createCogniLearnServices } = await import('../src/bootstrap.js');
-    const services = createCogniLearnServices();
+    const services = await createCogniLearnServices();
     expect(services.eventBus).toBeDefined();
     expect(services.memory).toBeDefined();
     expect(services.twin).toBeDefined();
@@ -26,6 +26,17 @@ describe('@cognilearn/sdk-react-native smoke', () => {
     expect(services.sessions).toBeDefined();
     expect(services.analytics).toBeDefined();
     expect(services.rag).toBeDefined();
+    expect(services.llm).toBeDefined();
+    expect(services.agentRouter).toBeDefined();
+  });
+
+  it('loads bundled english pack when requested', async () => {
+    const { createCogniLearnServices } = await import('../src/bootstrap.js');
+    const services = await createCogniLearnServices({ useBundledEnglishPack: true });
+
+    expect(services.knowledgePack?.manifest.id).toBe('english');
+    expect(services.knowledgePack?.graph.concepts.size).toBe(120);
+    expect(services.knowledgePack?.documents).toHaveLength(12);
   });
 
   it('opens sqlite connection with mock driver', async () => {

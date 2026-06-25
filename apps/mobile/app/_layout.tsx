@@ -3,7 +3,9 @@ import { CogniLearnProvider } from '@cognilearn/sdk-react-native';
 
 export default function RootLayout() {
   return (
-    <CogniLearnProvider config={{ locale: 'pt-PT', displayName: 'Maria' }}>
+    <CogniLearnProvider
+      config={{ locale: 'pt-PT', displayName: 'Maria', useBundledEnglishPack: true }}
+    >
       <Stack screenOptions={{ headerShown: false }}>
         <Stack.Screen name="index" />
         <Stack.Screen name="onboarding" />

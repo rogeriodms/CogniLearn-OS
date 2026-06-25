@@ -2,8 +2,9 @@
   "extends": "@cognilearn/tsconfig/react-native.json",
   "compilerOptions": {
     "outDir": "dist",
-    "rootDir": "src",
-    "noEmit": true
+    "rootDir": ".",
+    "noEmit": true,
+    "resolveJsonModule": true
   },
-  "include": ["src/**/*", "tests/**/*", "vitest.config.ts"]
+  "include": ["src/**/*", "tests/**/*", "vitest.config.ts", "../../knowledge-packs/english/*.json"]
 }

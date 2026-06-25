@@ -13,7 +13,7 @@
     }
   },
   "scripts": {
-    "build": "tsup src/index.ts --format esm --dts --clean",
+    "build": "tsup",
     "clean": "rm -rf dist",
     "lint": "eslint src tests",
     "typecheck": "tsc --noEmit",
@@ -28,6 +28,9 @@
     "@cognilearn/reflection": "workspace:*",
     "@cognilearn/shared": "workspace:*",
     "@cognilearn/teacher": "workspace:*"
+  },
+  "optionalDependencies": {
+    "node-llama-cpp": "^3.4.0"
   },
   "devDependencies": {
     "@cognilearn/eslint-config": "workspace:*",

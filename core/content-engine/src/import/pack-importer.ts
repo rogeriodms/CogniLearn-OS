@@ -2,7 +2,8 @@ import { readFile } from 'node:fs/promises';
 import { join } from 'node:path';
 
 import { loadConceptGraphFromJson } from '../concepts/concept-graph.js';
-import type { LoadedKnowledgePack } from '../domain/types.js';
+import { loadPackDocuments } from '../import/pack-document-loader.js';
+import type { LoadedKnowledgePack, PackDocument } from '../domain/types.js';
 import { parseKnowledgePackManifest } from '../manifest/manifest-validator.js';
 
 export interface PackImporterOptions {
@@ -28,6 +29,7 @@ export class PackImporter {
     }
 
     const graph = loadConceptGraphFromJson(conceptsRaw);
+    const documents = await loadPackDocuments(this.options.packDirectory);
 
     if (validation.manifest.conceptCount !== graph.concepts.size) {
       throw new Error(
@@ -38,6 +40,7 @@ export class PackImporter {
     return {
       manifest: validation.manifest,
       graph,
+      documents,
       packPath: this.options.packDirectory,
     };
   }

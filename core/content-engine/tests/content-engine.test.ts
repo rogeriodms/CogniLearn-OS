@@ -3,6 +3,7 @@ import { fileURLToPath } from 'node:url';
 import { describe, expect, it } from 'vitest';
 
 import { loadConceptGraphFromJson } from '../src/concepts/concept-graph.js';
+import { loadKnowledgePackFromBundleFile } from '../src/import/pack-bundle-loader.js';
 import { PackImporter, resolveEnglishPackPath } from '../src/import/pack-importer.js';
 import { parseKnowledgePackManifest } from '../src/manifest/manifest-validator.js';
 
@@ -77,7 +78,18 @@ describe('PackImporter', () => {
     const loaded = await new PackImporter({ packDirectory: packPath }).load();
 
     expect(loaded.manifest.id).toBe('english');
-    expect(loaded.graph.concepts.size).toBe(10);
-    expect(loaded.graph.getConcept('english:greetings')?.label).toBe('Greetings');
+    expect(loaded.graph.concepts.size).toBe(120);
+    expect(loaded.documents.length).toBe(12);
+    expect(loaded.graph.getConcept('english:greet-hello')?.label).toBe('Saying Hello');
+    expect(loaded.graph.getRoots().length).toBeGreaterThan(0);
+  });
+
+  it('loads english pack from documents.bundle.json', async () => {
+    const packPath = resolveEnglishPackPath(MONOREPO_ROOT);
+    const loaded = await loadKnowledgePackFromBundleFile(packPath);
+
+    expect(loaded.manifest.documentCount).toBe(12);
+    expect(loaded.documents).toHaveLength(12);
+    expect(loaded.graph.concepts.size).toBe(120);
   });
 });

@@ -20,7 +20,9 @@
     "test": "vitest run"
   },
   "dependencies": {
+    "@cognilearn/ai-runtime": "workspace:*",
     "@cognilearn/analytics": "workspace:*",
+    "@cognilearn/content-engine": "workspace:*",
     "@cognilearn/digital-twin": "workspace:*",
     "@cognilearn/learning-engine": "workspace:*",
     "@cognilearn/memory-engine": "workspace:*",

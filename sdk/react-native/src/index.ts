@@ -40,6 +40,6 @@ export type { UseStartSessionResult } from './hooks/useStartSession.js';
 export { useAnalytics } from './hooks/useAnalytics.js';
 export type { UseAnalyticsResult } from './hooks/useAnalytics.js';
 
+export { bootstrapCogniLearn, createCogniLearnServices, resolveEnglishPackPath } from './bootstrap.js';
 export { openCogniLearnDatabase } from './sqlite/connection.js';
-export { bootstrapCogniLearn, createCogniLearnServices } from './bootstrap.js';
 export { mapDigitalTwinToSnapshot } from './types.js';
