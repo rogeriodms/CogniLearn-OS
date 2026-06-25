@@ -312,8 +312,6 @@ def main() -> int:
                 "inline": False,
             }
         )
-    elif file_list and not commit_field:
-        pass  # já incluído acima
 
     payload = {
         "embeds": [
