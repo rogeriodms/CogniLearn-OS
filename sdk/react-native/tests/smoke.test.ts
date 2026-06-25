@@ -36,7 +36,20 @@ describe('@cognilearn/sdk-react-native smoke', () => {
 
     expect(services.knowledgePack?.manifest.id).toBe('english');
     expect(services.knowledgePack?.graph.concepts.size).toBe(120);
-    expect(services.knowledgePack?.documents).toHaveLength(12);
+    expect(services.knowledgePack?.documents).toHaveLength(45);
+    expect(services.lessonFacade).toBeDefined();
+  });
+
+  it('starts agent-backed lesson flow', async () => {
+    const { createCogniLearnServices } = await import('../src/bootstrap.js');
+    const { createLearnerId } = await import('@cognilearn/shared');
+    const services = await createCogniLearnServices({ useBundledEnglishPack: true });
+    const learnerId = createLearnerId('00000000-0000-4000-8000-000000000099');
+
+    const flow = await services.lessonFacade.startLesson({ learnerId });
+    expect(flow.session.lessonTitle).toBeTruthy();
+    expect(flow.teacherMessage.length).toBeGreaterThan(0);
+    expect(flow.motivationMessage.length).toBeGreaterThan(0);
   });
 
   it('opens sqlite connection with mock driver', async () => {

@@ -1,0 +1,15 @@
+appId: com.cognilearn.mobile
+---
+- launchApp
+- assertVisible:
+    id: dashboard.screen
+- tapOn:
+    id: button.dashboard.start
+- assertVisible:
+    id: lesson.screen
+- assertVisible:
+    id: lesson.teacher.message
+- tapOn:
+    id: lesson.advance
+- assertVisible:
+    id: lesson.phase

@@ -10,10 +10,31 @@
       "domain": "alphabet"
     },
     {
+      "documentId": "doc-phonics-consonants",
+      "relativePath": "alphabet/doc-phonics-consonants.md",
+      "title": "Consonant Sounds in English",
+      "content": "# Consonant Sounds in English\n\n## Common consonants\n\n**b, c, d, f, g, h, j, k, l, m, n, p, q, r, s, t, v, w, x, y, z**\n\n## Sounds to practice\n\n- **th** in *think* and *this*\n- **r** vs Portuguese rolled R\n- **h** at the start of words\n\n## Examples\n\n- **cat**, **dog**, **fish**, **house**, **yellow**\n",
+      "domain": "alphabet"
+    },
+    {
+      "documentId": "doc-phonics-vowels",
+      "relativePath": "alphabet/doc-phonics-vowels.md",
+      "title": "Vowel Sounds in English",
+      "content": "# Vowel Sounds in English\n\n## Short vowels\n\n**a** as in *cat*, **e** as in *bed*, **i** as in *sit*, **o** as in *hot*, **u** as in *cup*.\n\n## Long vowels\n\nSay the letter name: *cake*, *see*, *bike*, *home*, *cute*.\n\n## For Portuguese speakers\n\nEnglish vowels are often shorter than in Portuguese. Practice minimal pairs: *ship* vs *sheep*.\n",
+      "domain": "alphabet"
+    },
+    {
       "documentId": "doc-articles-a-an-the",
       "relativePath": "grammar/doc-articles-a-an-the.md",
       "title": "Articles: a, an, the",
       "content": "# Articles: a, an, the\n\n## Indefinite articles — a / an\n\nUse **a** before consonant sounds: a book, a university (sounds like \"yoo\")  \nUse **an** before vowel sounds: an apple, an hour (silent h)\n\n## Definite article — the\n\nUse **the** when the listener knows which thing you mean:\n\n- **The** sun is bright. (there is only one sun)\n- I read **the** book you recommended. (specific book)\n\n## Zero article\n\nNo article with:\n\n- Plural generalizations: I like **cats**.\n- Uncountable nouns: I drink **water**.\n- Most country names: I live in **Brazil**.\n\n## Tips for Portuguese speakers\n\nPortuguese often uses articles where English does not. Compare:\n\n- PT: *Eu gosto do futebol.* → EN: I like **football** (no \"the\")\n",
+      "domain": "grammar"
+    },
+    {
+      "documentId": "doc-present-simple-adverbs",
+      "relativePath": "grammar/doc-present-simple-adverbs.md",
+      "title": "Adverbs of Frequency",
+      "content": "# Adverbs of Frequency\n\n## Common adverbs\n\nalways, usually, often, sometimes, rarely, never\n\n## Position\n\nBefore the main verb: I **always** drink tea. After *be*: She is **often** late.\n\n## Examples\n\nI sometimes cook at home. He never eats meat.\n",
       "domain": "grammar"
     },
     {
@@ -38,6 +59,34 @@
       "domain": "grammar"
     },
     {
+      "documentId": "doc-present-simple-questions",
+      "relativePath": "grammar/doc-present-simple-questions.md",
+      "title": "Present Simple — Questions",
+      "content": "# Present Simple — Questions\n\n## Yes/No questions\n\n**Do** you like coffee? **Does** she work here?\n\n## Wh- questions\n\nWhat do you do? Where does he live? When do they study?\n\n## Short answers\n\nYes, I do. / No, she doesn't.\n",
+      "domain": "grammar"
+    },
+    {
+      "documentId": "doc-present-simple-wh-questions",
+      "relativePath": "grammar/doc-present-simple-wh-questions.md",
+      "title": "Wh- Questions in Present Simple",
+      "content": "# Wh- Questions in Present Simple\n\n## Question words\n\nWhat, Where, When, Why, Who, How\n\n## Structure\n\nWh-word + do/does + subject + base verb?\n\n## Examples\n\nWhat do you study? Where does she work? How do they travel to school?\n",
+      "domain": "grammar"
+    },
+    {
+      "documentId": "doc-formal-informal",
+      "relativePath": "greetings/doc-formal-informal.md",
+      "title": "Formal and Informal Greetings",
+      "content": "# Formal and Informal Greetings\n\n## Formal\n\nGood morning, Good afternoon, Good evening. Use with teachers, clients, or strangers.\n\n## Informal\n\nHi, Hey, What's up? Use with friends and peers.\n\n## Choosing the right greeting\n\nIn a job interview say **Good morning**. With classmates say **Hi**.\n",
+      "domain": "greetings"
+    },
+    {
+      "documentId": "doc-goodbye-phrases",
+      "relativePath": "greetings/doc-goodbye-phrases.md",
+      "title": "Goodbye Phrases",
+      "content": "# Goodbye Phrases\n\n## Common goodbyes\n\nGoodbye, Bye, See you later, See you tomorrow, Take care.\n\n## Polite closings\n\nHave a nice day! It was nice talking to you.\n\n## Practice\n\nMatch the situation: leaving a shop → **Bye, thanks!** Ending a meeting → **Goodbye, see you next week.**\n",
+      "domain": "greetings"
+    },
+    {
       "documentId": "doc-greetings-01",
       "relativePath": "greetings/doc-greetings-01.md",
       "title": "English Greetings — A1",
@@ -52,11 +101,81 @@
       "domain": "introductions"
     },
     {
+      "documentId": "doc-intro-hobbies",
+      "relativePath": "introductions/doc-intro-hobbies.md",
+      "title": "Hobbies and Interests",
+      "content": "# Hobbies and Interests\n\n## Likes\n\nI like reading. I enjoy playing football. I love music.\n\n## Dislikes\n\nI don't like cooking. I am not interested in politics.\n\n## Questions\n\nWhat do you like to do in your free time?\n",
+      "domain": "introductions"
+    },
+    {
+      "documentId": "doc-intro-occupation",
+      "relativePath": "introductions/doc-intro-occupation.md",
+      "title": "Jobs and Occupations",
+      "content": "# Jobs and Occupations\n\n## Key phrases\n\nI am a student. I work as a nurse. I am unemployed. I am retired.\n\n## Common jobs\n\nteacher, doctor, engineer, driver, chef, salesperson\n\n## Questions\n\nWhat do you do? Where do you work?\n",
+      "domain": "introductions"
+    },
+    {
+      "documentId": "doc-personal-info",
+      "relativePath": "introductions/doc-personal-info.md",
+      "title": "Personal Information",
+      "content": "# Personal Information\n\n## Basic questions\n\nWhat is your name? How old are you? Where are you from? What do you do?\n\n## Answers\n\nMy name is Ana. I am 28 years old. I am from Brazil. I am a designer.\n\n## Spelling\n\nCan you spell that, please? — A-N-A.\n",
+      "domain": "introductions"
+    },
+    {
+      "documentId": "doc-listening-daily-routine",
+      "relativePath": "listening-basics/doc-listening-daily-routine.md",
+      "title": "Listening: Daily Routine",
+      "content": "# Listening: Daily Routine\n\n## Time markers\n\nin the morning, at noon, in the evening, before bed\n\n## Sequence words\n\nfirst, then, after that, finally\n\n## Task\n\nOrder the activities you hear: wake up → breakfast → work.\n",
+      "domain": "listening-basics"
+    },
+    {
+      "documentId": "doc-listening-directions",
+      "relativePath": "listening-basics/doc-listening-directions.md",
+      "title": "Listening: Directions",
+      "content": "# Listening: Directions\n\n## Direction words\n\nturn left, turn right, go straight, next to, opposite\n\n## Landmarks\n\nthe bank, the station, the traffic lights\n\n## Task\n\nDraw the route you hear on a simple map.\n",
+      "domain": "listening-basics"
+    },
+    {
       "documentId": "doc-listening-greetings",
       "relativePath": "listening-basics/doc-listening-greetings.md",
       "title": "Listening: Greetings",
       "content": "# Listening: Greetings\n\n## What to listen for\n\nWhen you hear greetings in English, focus on:\n\n1. **The greeting word** — Hello, Hi, Good morning\n2. **The response** — Fine, thanks. And you?\n3. **The tone** — formal vs informal\n\n## Common dialogues\n\n**Dialogue 1 — Informal**\n- A: Hi! How are you?\n- B: I'm good, thanks. And you?\n- A: Great!\n\n**Dialogue 2 — Formal**\n- A: Good morning, Mr. Silva.\n- B: Good morning. How are you today?\n- A: Very well, thank you.\n\n## Listening tips\n\n- **How are you?** often sounds like *\"Howarya?\"* in fast speech.\n- **Thank you** can sound like *\"Thanks\"* or *\"Thank ya\"*.\n\n## Practice activity\n\nListen for these phrases and write them down:\n\n1. Nice to meet you\n2. See you later\n3. Have a good day\n",
       "domain": "listening-basics"
+    },
+    {
+      "documentId": "doc-listening-numbers",
+      "relativePath": "listening-basics/doc-listening-numbers.md",
+      "title": "Listening: Numbers",
+      "content": "# Listening: Numbers\n\n## What to listen for\n\nDistinguish teens (13–19) from tens (30, 40…). Stress helps: thir**teen** vs **thir**ty.\n\n## Practice\n\nListen and write: phone numbers, prices, ages.\n\n## Tip\n\nRepeat numbers aloud immediately after hearing them.\n",
+      "domain": "listening-basics"
+    },
+    {
+      "documentId": "doc-listening-present-simple",
+      "relativePath": "listening-basics/doc-listening-present-simple.md",
+      "title": "Listening: Present Simple",
+      "content": "# Listening: Present Simple\n\n## Focus\n\nListen for base verbs and -s endings in routines: *She works*, *They play*.\n\n## Dialogue pattern\n\nA: What do you do? B: I work in a hospital.\n\n## Activity\n\nIdentify three daily habits in a short audio clip.\n",
+      "domain": "listening-basics"
+    },
+    {
+      "documentId": "doc-listening-shopping",
+      "relativePath": "listening-basics/doc-listening-shopping.md",
+      "title": "Listening: Shopping Dialogues",
+      "content": "# Listening: Shopping Dialogues\n\n## Key phrases\n\nHow can I help you? I am just looking. Can I pay by card?\n\n## Numbers in context\n\nThat will be twelve fifty, please.\n\n## Practice\n\nMatch the customer request to the shop assistant reply.\n",
+      "domain": "listening-basics"
+    },
+    {
+      "documentId": "doc-dates-birthday",
+      "relativePath": "numbers-dates/doc-dates-birthday.md",
+      "title": "Birthdays and Dates",
+      "content": "# Birthdays and Dates\n\n## Asking\n\nWhen is your birthday? — My birthday is on March 12th.\n\n## Ordinal numbers\n\n1st first, 2nd second, 3rd third, 4th fourth…\n\n## Writing dates\n\nUK: 12/03/2025. US: 03/12/2025. Say the month to avoid confusion.\n",
+      "domain": "numbers-dates"
+    },
+    {
+      "documentId": "doc-dates-calendar",
+      "relativePath": "numbers-dates/doc-dates-calendar.md",
+      "title": "Days, Months and Calendar",
+      "content": "# Days, Months and Calendar\n\n## Days of the week\n\nMonday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday\n\n## Months\n\nJanuary through December\n\n## Using on/in\n\n**on** Monday, **in** January, **on** the 5th of May\n",
+      "domain": "numbers-dates"
     },
     {
       "documentId": "doc-numbers-1-100",
@@ -66,11 +185,67 @@
       "domain": "numbers-dates"
     },
     {
+      "documentId": "doc-time-clock",
+      "relativePath": "numbers-dates/doc-time-clock.md",
+      "title": "Telling the Time",
+      "content": "# Telling the Time\n\n## Hours\n\nIt is three o'clock. It is half past two. It is quarter to five.\n\n## AM and PM\n\n9 AM = morning. 9 PM = evening.\n\n## Questions\n\nWhat time is it? — It is ten past four.\n",
+      "domain": "numbers-dates"
+    },
+    {
+      "documentId": "doc-time-schedules",
+      "relativePath": "numbers-dates/doc-time-schedules.md",
+      "title": "Schedules and Appointments",
+      "content": "# Schedules and Appointments\n\n## Making appointments\n\nAt what time? On which day? Can we meet on Tuesday at 3 PM?\n\n## Prepositions\n\n**at** 3 o'clock, **on** Monday, **in** the morning\n\n## Examples\n\nThe class starts at 9 AM. The meeting is on Friday.\n",
+      "domain": "numbers-dates"
+    },
+    {
+      "documentId": "doc-pronunciation-th-sounds",
+      "relativePath": "speaking-prompts/doc-pronunciation-th-sounds.md",
+      "title": "Pronunciation: /θ/ and /ð/",
+      "content": "# Pronunciation: /θ/ and /ð/\n\n## /θ/ voiceless\n\n**th** in *think*, *three*, *mouth* — tongue between teeth, no voice.\n\n## /ð/ voiced\n\n**th** in *this*, *that*, *mother* — same position with voice.\n\n## Practice\n\nRepeat: think — this — three — the — thank — they.\n",
+      "domain": "speaking-prompts"
+    },
+    {
+      "documentId": "doc-speaking-daily-routine",
+      "relativePath": "speaking-prompts/doc-speaking-daily-routine.md",
+      "title": "Speaking: Daily Routine",
+      "content": "# Speaking: Daily Routine\n\n## Model\n\nI wake up at 7. I have breakfast and go to work. I finish at 6 PM.\n\n## Time expressions\n\nUse *always*, *usually*, *sometimes* with present simple.\n\n## Prompt\n\nDescribe your typical weekday in 6 sentences.\n",
+      "domain": "speaking-prompts"
+    },
+    {
+      "documentId": "doc-speaking-food-order",
+      "relativePath": "speaking-prompts/doc-speaking-food-order.md",
+      "title": "Speaking: Order Food",
+      "content": "# Speaking: Order Food\n\n## At a café\n\nI would like a coffee, please. Can I have the menu?\n\n## At a restaurant\n\nI will have the soup and a salad. Still water, please.\n\n## Roleplay\n\nOrder a meal and ask for the bill politely.\n",
+      "domain": "speaking-prompts"
+    },
+    {
       "documentId": "doc-speaking-intro-self",
       "relativePath": "speaking-prompts/doc-speaking-intro-self.md",
       "title": "Speaking: Introduce Yourself",
       "content": "# Speaking: Introduce Yourself\n\n## Key phrases\n\n- **My name is** Maria. / **I'm** Maria.\n- **I'm from** Brazil. / **I come from** São Paulo.\n- **I'm** a student. / **I work as** a nurse.\n- **Nice to meet you.** / **Pleased to meet you.**\n\n## Full introduction model\n\n> Hello! My name is João. I'm from Brazil. I'm a software developer. Nice to meet you!\n\n## Follow-up questions\n\nAfter introducing yourself, ask:\n\n- What do you do?\n- Where are you from?\n- Do you live here?\n\n## Pronunciation focus\n\n- **I'm** — sounds like *\"aim\"*\n- **from** — the /r/ is soft in British English\n- Stress your **name** clearly when spelling it\n\n## Roleplay prompt\n\nImagine you meet a new colleague. Introduce yourself in 4–5 sentences. Include: name, origin, job, and one hobby.\n",
       "domain": "speaking-prompts"
+    },
+    {
+      "documentId": "doc-speaking-likes-dislikes",
+      "relativePath": "speaking-prompts/doc-speaking-likes-dislikes.md",
+      "title": "Speaking: Likes and Dislikes",
+      "content": "# Speaking: Likes and Dislikes\n\n## Like\n\nI like… I love… I enjoy…\n\n## Dislike\n\nI don't like… I hate… I am not keen on…\n\n## Prompt\n\nTalk about three things you like and two you dislike.\n",
+      "domain": "speaking-prompts"
+    },
+    {
+      "documentId": "doc-speaking-travel",
+      "relativePath": "speaking-prompts/doc-speaking-travel.md",
+      "title": "Speaking: Travel Plans",
+      "content": "# Speaking: Travel Plans\n\n## Useful phrases\n\nI am going to… I would like to visit… Next month I will travel to…\n\n## Questions\n\nWhere are you going? How long will you stay?\n\n## Prompt\n\nDescribe a trip you want to take: destination, transport, activities.\n",
+      "domain": "speaking-prompts"
+    },
+    {
+      "documentId": "doc-vocab-clothing",
+      "relativePath": "vocabulary-daily/doc-vocab-clothing.md",
+      "title": "Clothing Vocabulary",
+      "content": "# Clothing Vocabulary\n\n## Items\n\nshirt, pants, dress, shoes, jacket, hat, socks\n\n## Shopping\n\nCan I try this on? How much is it? I am looking for a blue shirt.\n\n## Seasons\n\nIn winter I wear a coat. In summer I wear shorts.\n",
+      "domain": "vocabulary-daily"
     },
     {
       "documentId": "doc-vocab-colors",
@@ -80,10 +255,66 @@
       "domain": "vocabulary-daily"
     },
     {
+      "documentId": "doc-vocab-emotions",
+      "relativePath": "vocabulary-daily/doc-vocab-emotions.md",
+      "title": "Feelings and Emotions",
+      "content": "# Feelings and Emotions\n\n## Basic feelings\n\nhappy, sad, tired, angry, excited, nervous, bored\n\n## I feel…\n\nI feel happy today. She feels tired after work.\n\n## Questions\n\nHow do you feel? — I feel great!\n",
+      "domain": "vocabulary-daily"
+    },
+    {
       "documentId": "doc-vocab-family-nuclear",
       "relativePath": "vocabulary-daily/doc-vocab-family-nuclear.md",
       "title": "Nuclear Family Vocabulary",
       "content": "# Nuclear Family Vocabulary\n\n## Core words\n\n| English | Portuguese |\n|---------|------------|\n| mother / mom | mãe |\n| father / dad | pai |\n| sister | irmã |\n| brother | irmão |\n| son | filho |\n| daughter | filha |\n| parents | pais |\n| children | filhos |\n\n## Example sentences\n\n- My **mother** is a teacher.\n- I have one **brother** and two **sisters**.\n- Her **parents** live in Lisbon.\n- They have three **children**.\n\n## Possessives\n\n- my mother → **my** mom\n- his sister → **his** sister\n- their parents → **their** parents\n\n## Speaking practice\n\nDescribe your family: *I have a small family. My father is… My mother is…*\n",
+      "domain": "vocabulary-daily"
+    },
+    {
+      "documentId": "doc-vocab-food-fruits",
+      "relativePath": "vocabulary-daily/doc-vocab-food-fruits.md",
+      "title": "Fruits and Vegetables",
+      "content": "# Fruits and Vegetables\n\n## Fruits\n\napple, banana, orange, grape, strawberry, mango\n\n## Vegetables\n\ncarrot, tomato, potato, onion, lettuce, broccoli\n\n## Countable vs uncountable\n\nan apple, some rice, a tomato, some water\n",
+      "domain": "vocabulary-daily"
+    },
+    {
+      "documentId": "doc-vocab-home-rooms",
+      "relativePath": "vocabulary-daily/doc-vocab-home-rooms.md",
+      "title": "Rooms in the House",
+      "content": "# Rooms in the House\n\n## Rooms\n\nkitchen, bedroom, bathroom, living room, dining room, garage\n\n## Sentences\n\nI cook in the kitchen. I sleep in the bedroom.\n\n## There is / There are\n\nThere is a sofa in the living room.\n",
+      "domain": "vocabulary-daily"
+    },
+    {
+      "documentId": "doc-vocab-meals",
+      "relativePath": "vocabulary-daily/doc-vocab-meals.md",
+      "title": "Meals and Food Times",
+      "content": "# Meals and Food Times\n\n## Meals\n\nbreakfast, lunch, dinner, snack\n\n## Phrases\n\nI have breakfast at 7. Let's have lunch together.\n\n## Restaurant\n\nmenu, order, bill, tip\n",
+      "domain": "vocabulary-daily"
+    },
+    {
+      "documentId": "doc-vocab-school",
+      "relativePath": "vocabulary-daily/doc-vocab-school.md",
+      "title": "School and Education",
+      "content": "# School and Education\n\n## People and places\n\nteacher, student, classroom, library, homework, exam\n\n## Sentences\n\nI study English at school. The teacher explains the lesson.\n\n## Subjects\n\nmath, science, history, geography, art\n",
+      "domain": "vocabulary-daily"
+    },
+    {
+      "documentId": "doc-vocab-shopping",
+      "relativePath": "vocabulary-daily/doc-vocab-shopping.md",
+      "title": "Shopping Vocabulary",
+      "content": "# Shopping Vocabulary\n\n## At the store\n\nHow much is this? I would like to buy… Do you accept cards?\n\n## Sizes\n\nsmall, medium, large — Can I try a medium?\n\n## Receipt\n\nCan I have a receipt, please?\n",
+      "domain": "vocabulary-daily"
+    },
+    {
+      "documentId": "doc-vocab-transport",
+      "relativePath": "vocabulary-daily/doc-vocab-transport.md",
+      "title": "Transportation",
+      "content": "# Transportation\n\n## Modes\n\nbus, train, car, bike, subway, plane, taxi\n\n## Phrases\n\nI take the bus to work. I go by train.\n\n## Tickets\n\nsingle ticket, return ticket, platform, departure\n",
+      "domain": "vocabulary-daily"
+    },
+    {
+      "documentId": "doc-vocab-weather",
+      "relativePath": "vocabulary-daily/doc-vocab-weather.md",
+      "title": "Weather Vocabulary",
+      "content": "# Weather Vocabulary\n\n## Conditions\n\nsunny, rainy, cloudy, windy, snowy, hot, cold\n\n## Questions\n\nWhat is the weather like today? — It is sunny and warm.\n\n## Forecast\n\nIt will rain tomorrow. The temperature is 25 degrees.\n",
       "domain": "vocabulary-daily"
     }
   ]

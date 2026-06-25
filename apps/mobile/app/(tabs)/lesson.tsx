@@ -1,27 +1,71 @@
-import { StyleSheet, Text, View } from 'react-native';
-import { useStartSession } from '@cognilearn/sdk-react-native';
+import { ScrollView, StyleSheet, Text, View } from 'react-native';
+import { useLessonFlow } from '@cognilearn/sdk-react-native';
 
 import { SessionButton } from '../../components/SessionButton';
 import { theme } from '../../theme';
 
 export default function LessonScreen() {
-  const { session, isLoading, startSession } = useStartSession();
+  const {
+    session,
+    motivationMessage,
+    teacherMessage,
+    reflectionMessage,
+    isLoading,
+    startLesson,
+    advancePhase,
+  } = useLessonFlow();
 
   return (
-    <View style={styles.container} testID="lesson.screen">
+    <ScrollView contentContainerStyle={styles.container} testID="lesson.screen">
       {session ? (
         <>
-          <Text style={styles.title}>{session.lessonTitle}</Text>
+          <Text style={styles.title} testID="lesson.title">
+            {session.lessonTitle}
+          </Text>
           <Text style={styles.subtitle}>
             Step {session.step} / {session.totalSteps}
           </Text>
           <View style={styles.phaseCard}>
             <Text style={styles.phaseLabel}>Phase</Text>
-            <Text style={styles.phaseValue}>{session.phase}</Text>
+            <Text style={styles.phaseValue} testID="lesson.phase">
+              {session.phase}
+            </Text>
           </View>
-          <Text style={styles.body}>
-            Lesson flow placeholder. Session state is wired through the SDK orchestrator.
-          </Text>
+
+          {motivationMessage ? (
+            <View style={styles.messageCard}>
+              <Text style={styles.messageLabel}>Motivation</Text>
+              <Text style={styles.messageBody} testID="lesson.motivation.message">
+                {motivationMessage}
+              </Text>
+            </View>
+          ) : null}
+
+          <View style={styles.messageCard}>
+            <Text style={styles.messageLabel}>
+              {session.phase === 'summary' ? 'Reflection' : 'Teacher'}
+            </Text>
+            <Text style={styles.messageBody} testID="lesson.teacher.message">
+              {session.phase === 'summary' && reflectionMessage
+                ? reflectionMessage
+                : teacherMessage}
+            </Text>
+          </View>
+
+          {session.phase !== 'completed' ? (
+            <SessionButton
+              label={session.phase === 'intro' ? 'Start practice' : 'Continue'}
+              loading={isLoading}
+              onPress={() => {
+                void advancePhase();
+              }}
+              testID="lesson.advance"
+            />
+          ) : (
+            <Text style={styles.completed} testID="lesson.summary.done">
+              Session complete. Great work!
+            </Text>
+          )}
         </>
       ) : (
         <>
@@ -31,28 +75,46 @@ export default function LessonScreen() {
             label="Start session"
             loading={isLoading}
             onPress={() => {
-              void startSession();
+              void startLesson();
             }}
             testID="button.lesson.start"
           />
         </>
       )}
-    </View>
+    </ScrollView>
   );
 }
 
 const styles = StyleSheet.create({
-  body: {
-    color: theme.colors.textSecondary,
-    fontSize: 16,
-    lineHeight: 24,
+  completed: {
+    color: theme.colors.success,
+    fontSize: 18,
+    fontWeight: '600',
+    textAlign: 'center',
   },
   container: {
     backgroundColor: theme.colors.background,
-    flex: 1,
+    flexGrow: 1,
     gap: theme.spacing[4],
     paddingHorizontal: theme.spacing.screenPaddingHorizontal,
     paddingVertical: theme.spacing.screenPaddingVertical,
+  },
+  messageBody: {
+    color: theme.colors.textPrimary,
+    fontSize: 16,
+    lineHeight: 24,
+  },
+  messageCard: {
+    backgroundColor: theme.colors.backgroundSecondary,
+    borderRadius: theme.radius.card,
+    gap: theme.spacing[2],
+    padding: theme.spacing.cardPadding,
+  },
+  messageLabel: {
+    color: theme.colors.textSecondary,
+    fontSize: 12,
+    fontWeight: '600',
+    textTransform: 'uppercase',
   },
   phaseCard: {
     backgroundColor: theme.colors.primaryMuted,

@@ -11,10 +11,11 @@ export interface UseStartSessionResult {
   readonly startSession: () => Promise<SdkLearningSession>;
 }
 
+/** @deprecated Prefer `useLessonFlow` for agent-backed lesson sessions. */
 export function useStartSession(): UseStartSessionResult {
   const { services, config, isReady } = useCogniLearnContext();
   const [session, setSession] = useState<SdkLearningSession | null>(
-    () => services.sessions.getActiveSession(),
+    () => services.lessonFacade.getState()?.session ?? services.sessions.getActiveSession(),
   );
   const [isLoading, setIsLoading] = useState(false);
   const [error, setError] = useState<Error | null>(null);
@@ -26,14 +27,10 @@ export function useStartSession(): UseStartSessionResult {
 
     setIsLoading(true);
     try {
-      const started = await services.sessions.startSession({
-        learnerId: config.learnerId,
-        lessonId: 'lesson-3',
-        lessonTitle: 'Past Simple',
-      });
-      setSession(started);
+      const flow = await services.lessonFacade.startLesson({ learnerId: config.learnerId });
+      setSession(flow.session);
       setError(null);
-      return started;
+      return flow.session;
     } catch (cause) {
       const nextError =
         cause instanceof Error ? cause : new Error('Failed to start learning session');
@@ -42,7 +39,7 @@ export function useStartSession(): UseStartSessionResult {
     } finally {
       setIsLoading(false);
     }
-  }, [config.learnerId, isReady, services.sessions]);
+  }, [config.learnerId, isReady, services.lessonFacade]);
 
   return { session, isLoading, error, startSession };
 }

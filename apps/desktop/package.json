@@ -1,0 +1,31 @@
+{
+  "name": "@cognilearn/desktop",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "CogniLearn OS desktop shell (Node POC)",
+  "main": "./dist/main.js",
+  "scripts": {
+    "build": "tsup src/main.ts --format esm --clean",
+    "clean": "rm -rf dist",
+    "dev": "tsx src/main.ts",
+    "lint": "eslint src",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@cognilearn/ai-runtime": "workspace:*",
+    "@cognilearn/content-engine": "workspace:*",
+    "@cognilearn/planner": "workspace:*",
+    "@cognilearn/shared": "workspace:*"
+  },
+  "devDependencies": {
+    "@cognilearn/eslint-config": "workspace:*",
+    "@cognilearn/tsconfig": "workspace:*",
+    "eslint": "^9.17.0",
+    "tsup": "^8.3.5",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}

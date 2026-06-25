@@ -79,7 +79,7 @@ describe('PackImporter', () => {
 
     expect(loaded.manifest.id).toBe('english');
     expect(loaded.graph.concepts.size).toBe(120);
-    expect(loaded.documents.length).toBe(12);
+    expect(loaded.documents.length).toBe(45);
     expect(loaded.graph.getConcept('english:greet-hello')?.label).toBe('Saying Hello');
     expect(loaded.graph.getRoots().length).toBeGreaterThan(0);
   });
@@ -88,8 +88,8 @@ describe('PackImporter', () => {
     const packPath = resolveEnglishPackPath(MONOREPO_ROOT);
     const loaded = await loadKnowledgePackFromBundleFile(packPath);
 
-    expect(loaded.manifest.documentCount).toBe(12);
-    expect(loaded.documents).toHaveLength(12);
+    expect(loaded.manifest.documentCount).toBe(45);
+    expect(loaded.documents).toHaveLength(45);
     expect(loaded.graph.concepts.size).toBe(120);
   });
 });

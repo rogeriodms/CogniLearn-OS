@@ -23,6 +23,8 @@ import {
 } from '@cognilearn/content-engine';
 
 import { createInMemoryMemoryRepositories } from './infrastructure/in-memory-repositories.js';
+import { LessonSessionFacade } from './application/lesson-session-facade.js';
+import { ReactNativeLlamaProvider, isReactNativeRuntime } from './llm/react-native-llm-provider.js';
 import type { SqliteConnection } from './sqlite/connection.js';
 import type { CogniLearnConfig } from './context-types.js';
 
@@ -36,6 +38,7 @@ export interface CogniLearnServices {
   readonly rag: RagEngineService;
   readonly llm: ILLMProvider;
   readonly agentRouter: AgentRouter;
+  readonly lessonFacade: LessonSessionFacade;
   readonly knowledgePack?: LoadedKnowledgePack;
 }
 
@@ -47,11 +50,11 @@ export interface CreateServicesOptions {
   readonly indexPackIntoRag?: boolean;
 }
 
-function isReactNativeRuntime(): boolean {
-  return (
-    typeof navigator !== 'undefined' &&
-    (navigator as { product?: string }).product === 'ReactNative'
-  );
+function createPlatformLLM(config?: LLMProviderConfig): ILLMProvider {
+  if (isReactNativeRuntime()) {
+    return new ReactNativeLlamaProvider();
+  }
+  return createLLMProvider(config);
 }
 
 async function indexPackDocuments(
@@ -126,7 +129,7 @@ export async function createCogniLearnServices(
   });
   registerTwinEventHandlers(eventBus, twin);
 
-  const llm = createLLMProvider(options.llm);
+  const llm = createPlatformLLM(options.llm);
   const loadConfig = {
     modelPath: options.llm?.modelPath ?? 'mock',
     ...(options.llm?.contextSize !== undefined ? { contextSize: options.llm.contextSize } : {}),
@@ -149,7 +152,7 @@ export async function createCogniLearnServices(
     await indexPackDocuments(knowledgePack, rag, embedder);
   }
 
-  const base: Omit<CogniLearnServices, 'knowledgePack'> & {
+  const base: Omit<CogniLearnServices, 'knowledgePack' | 'lessonFacade'> & {
     knowledgePack?: LoadedKnowledgePack;
   } = {
     eventBus,
@@ -163,11 +166,15 @@ export async function createCogniLearnServices(
     agentRouter: new AgentRouter({ llm }),
   };
 
+  const lessonFacade = new LessonSessionFacade(
+    knowledgePack ? { ...base, knowledgePack } : base,
+  );
+
   if (knowledgePack) {
-    return { ...base, knowledgePack };
+    return { ...base, knowledgePack, lessonFacade };
   }
 
-  return base;
+  return { ...base, lessonFacade };
 }
 
 export interface BootstrapResult {

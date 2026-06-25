@@ -9,7 +9,8 @@
     "dev": "expo start",
     "lint": "eslint app",
     "typecheck": "tsc --noEmit",
-    "test": "vitest run"
+    "test": "vitest run",
+    "test:e2e": "maestro test e2e/maestro/flows/smoke.yaml"
   },
   "dependencies": {
     "@cognilearn/sdk-react-native": "workspace:*",
