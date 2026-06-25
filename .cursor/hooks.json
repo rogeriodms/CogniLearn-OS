@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "hooks": {
+    "stop": [
+      {
+        "command": ".cursor/hooks/auto_commit_push.py",
+        "timeout": 120
+      },
+      {
+        "command": ".cursor/hooks/discord_notify.py",
+        "timeout": 30
+      }
+    ]
+  }
+}

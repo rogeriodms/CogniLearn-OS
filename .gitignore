@@ -1,0 +1,25 @@
+# Ambiente e segredos (nunca commitar)
+.env
+.env.*
+!.env.example
+.cursor/discord-webhook.env
+.cursor/auto-commit.env
+.cursor/hooks/.last_auto_commit.json
+
+# Dependências e build
+node_modules/
+dist/
+build/
+.turbo/
+.expo/
+*.log
+
+# SO / IDE
+.DS_Store
+Thumbs.db
+.idea/
+*.swp
+
+# Modelos locais (GGUF — muito grandes)
+*.gguf
+models/

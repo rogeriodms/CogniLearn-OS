@@ -1,0 +1,40 @@
+---
+description: Commit e push automáticos ao concluir alterações; Discord notifica no stop
+alwaysApply: true
+---
+
+# Auto commit, push e notificação Discord
+
+Este projeto usa **hooks do Cursor** no evento `stop`. Não é necessário pedir commit manualmente ao utilizador.
+
+## Fluxo automático (`.cursor/hooks.json`)
+
+1. **`auto_commit_push.py`** — se houver alterações na branch atual:
+   - `git add -A` (exclui segredos: `.env`, `discord-webhook.env`, etc.)
+   - `git commit` com mensagem derivada do último pedido do utilizador
+   - `git push -u origin <branch-atual>`
+2. **`discord_notify.py`** — envia embed ao Discord com resumo, commit hash e estado do push
+
+## Regras para o agente
+
+- **Pode e deve** concluir tarefas sem perguntar se deve commitar — o hook faz isso ao terminar.
+- **Não** execute `git commit` / `git push` manualmente no meio da tarefa, salvo se o utilizador pedir explicitamente um commit intermédio.
+- **Nunca** altere ou commite: `.env`, `.cursor/discord-webhook.env`, `.cursor/auto-commit.env`, credenciais.
+- Se o push falhar (rede, permissões), reporte o erro ao utilizador; o Discord também mostrará o aviso.
+
+## Desativar temporariamente
+
+```bash
+# Em .cursor/auto-commit.env (copie de auto-commit.env.example)
+CURSOR_AUTO_COMMIT=0
+CURSOR_AUTO_PUSH=0
+```
+
+## Configuração Discord
+
+Ver `.cursor/DISCORD-NOTIFY.md`.
+
+## Mensagem de commit
+
+Formato: `{prefix}: {primeira linha do pedido do utilizador}`  
+Prefixo padrão: `chore` (configurável em `CURSOR_AUTO_COMMIT_PREFIX`).
